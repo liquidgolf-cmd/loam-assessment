@@ -3,36 +3,37 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Blind Spot Assessment — Loam Strategy</title>
+<title>Blind Spot Quiz | Loam Strategy</title>
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,600;0,700;1,300;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --bg:#141414;
-  --bg2:#1C1C1C;
-  --amber:#E8932A;
-  --amber-dim:rgba(232,147,42,.12);
-  --slate:#3D5A73;
-  --slate-dim:rgba(61,90,115,.35);
-  --cream:#F5F2ED;
-  --muted:rgba(245,242,237,.45);
-  --rule:rgba(255,255,255,.07);
-  --r:12px;
+  --bg:#FBF5E9;
+  --bg2:#fff;
+  --amber:#A8321C;
+  --amber-dim:rgba(168,50,28,.07);
+  --slate:#6F8569;
+  --cream:#2F2219;
+  --muted:#625040;
+  --rule:#DDD0B8;
+  --field:#97846A;
+  --r:8px;
 }
 html{scroll-behavior:smooth}
 body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--cream);min-height:100vh;display:flex;flex-direction:column;}
 
 /* TEST MODE */
-.test-banner{position:sticky;top:0;z-index:999;background:#e74c3c;color:#fff;text-align:center;padding:8px 16px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;}
+.test-banner{position:sticky;top:0;z-index:999;background:#e74c3c;color:#fff;text-align:center;padding:8px 16px;font-size:14px;font-weight:600;}
 
 /* HEADER */
 .hdr{padding:22px 40px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--rule);}
-.logo{display:flex;align-items:center;text-decoration:none;}
-.logo-img{height:32px;width:auto;display:block;}
-.hdr-right{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--cream);font-family:'Montserrat',sans-serif;line-height:1;}
+.logo img{width:36px;display:block;}.logo b{display:block;font-size:19px;letter-spacing:.02em;}.logo span span{font-size:11.5px;font-weight:500;letter-spacing:.075em;}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;}
+.hdr-right{font-size:14px;color:var(--muted);}
 
 /* PROGRESS */
 .progress-bar{height:2px;background:var(--rule);position:relative;}
@@ -43,100 +44,109 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--cream);mi
 .card{width:100%;max-width:620px;}
 
 /* INTRO */
-.intro-eyebrow{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--amber);margin-bottom:20px;}
-.intro-title{font-family:'Fraunces',serif;font-size:clamp(36px,6vw,54px);font-weight:300;line-height:1.1;letter-spacing:-.02em;color:var(--cream);margin-bottom:16px;}
-.intro-title strong{font-weight:600;}
+.intro-eyebrow{font-size:14px;font-weight:600;color:var(--amber);margin-bottom:20px;}
+.intro-title{font-family:'Fraunces',serif;font-size:clamp(36px,6vw,54px);font-weight:400;line-height:1.1;letter-spacing:-.02em;color:var(--cream);margin-bottom:16px;}
+.intro-title strong{font-weight:400;color:var(--amber);}
 .intro-body{font-size:16px;line-height:1.75;color:var(--muted);margin-bottom:36px;max-width:480px;}
 .intro-meta{display:flex;gap:24px;margin-bottom:44px;flex-wrap:wrap;}
-.meta-item{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);}
+.meta-item{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--muted);}
 .meta-dot{width:5px;height:5px;border-radius:50%;background:var(--amber);}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--amber);color:var(--bg);font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;padding:15px 30px;border-radius:var(--r);border:none;cursor:pointer;transition:all .2s;letter-spacing:-.01em;}
-.btn:hover{background:#d4831f;transform:translateY(-2px);}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--amber);color:#fff;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;padding:15px 30px;border-radius:var(--r);border:none;cursor:pointer;transition:all .2s;letter-spacing:-.01em;}
+.btn:hover{background:#8C2815;transform:translateY(-2px);}
 .btn:disabled{opacity:.5;cursor:not-allowed;transform:none;}
 .btn-ghost{background:transparent;color:var(--muted);border:1px solid var(--rule);margin-left:12px;}
-.btn-ghost:hover{color:var(--cream);border-color:rgba(255,255,255,.2);transform:translateY(-1px);}
+.btn-ghost:hover{color:var(--cream);border-color:var(--amber);transform:translateY(-1px);}
 
 /* QUESTION */
-.q-num{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:16px;}
-.q-text{font-family:'Fraunces',serif;font-size:clamp(22px,4vw,30px);font-weight:300;line-height:1.25;color:var(--cream);margin-bottom:36px;letter-spacing:-.01em;}
+.q-num{font-size:14px;font-weight:600;color:var(--muted);margin-bottom:16px;}
+.q-text{font-family:'Fraunces',serif;font-size:clamp(22px,4vw,30px);font-weight:400;line-height:1.25;color:var(--cream);margin-bottom:36px;letter-spacing:-.01em;}
 .options{display:flex;flex-direction:column;gap:10px;margin-bottom:32px;}
 .opt{display:flex;align-items:center;gap:14px;background:var(--bg2);border:1.5px solid var(--rule);border-radius:var(--r);padding:16px 20px;cursor:pointer;transition:all .2s;text-align:left;width:100%;font-family:inherit;}
-.opt:hover{border-color:rgba(232,147,42,.4);background:rgba(232,147,42,.06);}
+.opt:hover{border-color:rgba(168,50,28,.4);background:rgba(168,50,28,.06);}
 .opt.selected{border-color:var(--amber);background:var(--amber-dim);}
 .opt-letter{width:26px;height:26px;border-radius:6px;background:var(--rule);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;color:var(--muted);flex-shrink:0;transition:all .2s;}
-.opt.selected .opt-letter{background:var(--amber);color:var(--bg);}
+.opt.selected .opt-letter{background:var(--amber);color:#fff;}
 .opt-text{font-size:15px;color:var(--cream);line-height:1.4;}
 .q-nav{display:flex;align-items:center;gap:12px;}
-.q-back{background:none;border:none;color:var(--muted);font-size:13px;cursor:pointer;font-family:inherit;}
+.q-back{background:none;border:none;color:var(--muted);font-size:15px;cursor:pointer;font-family:inherit;}
 .q-back:hover{color:var(--cream);}
-.q-back:disabled{opacity:0;pointer-events:none;}
+.q-back:disabled{display:none;}
 
 /* RESULT */
 .result-card{background:var(--bg2);border:1px solid var(--rule);border-radius:16px;overflow:hidden;}
-.result-top{padding:40px 40px 32px;background:linear-gradient(135deg,rgba(232,147,42,.15) 0%,rgba(232,147,42,.04) 100%);border-bottom:1px solid var(--rule);}
-.result-eyebrow{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--amber);margin-bottom:16px;}
-.result-diagnosis{font-family:'Fraunces',serif;font-size:clamp(32px,6vw,52px);font-weight:600;line-height:1.05;color:var(--cream);letter-spacing:-.02em;margin-bottom:16px;}
-.result-sub{font-size:15px;line-height:1.75;color:var(--muted);max-width:480px;}
-.result-severity{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--bg);background:var(--amber);padding:5px 12px;border-radius:20px;margin-bottom:16px;}
+.result-top{padding:40px 40px 32px;background:#F1E8D6;border-bottom:1px solid var(--rule);}
+.result-eyebrow{font-size:14px;font-weight:600;color:var(--amber);margin-bottom:16px;}
+.result-diagnosis{font-family:'Fraunces',serif;font-size:clamp(32px,6vw,52px);font-weight:500;line-height:1.05;color:var(--cream);letter-spacing:-.02em;margin-bottom:16px;}
+.result-sub{font-size:16px;line-height:1.75;color:var(--muted);max-width:480px;}
+.result-severity{display:inline-block;font-size:14px;font-weight:700;color:#fff;background:var(--amber);padding:5px 12px;border-radius:20px;margin-bottom:16px;}
 .result-body{padding:32px 40px;}
 
 /* SAID VS SHOWN */
 .said{margin-bottom:32px;border:1px solid var(--rule);border-radius:var(--r);overflow:hidden;}
-.said-label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--amber);padding:16px 20px 0;}
+.said-label{font-size:14px;font-weight:600;color:var(--amber);padding:16px 20px 0;}
 .said-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);margin-top:12px;}
 .said-cell{background:var(--bg2);padding:16px 20px;}
-.said-k{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:6px;}
-.said-v{font-size:15px;line-height:1.5;color:var(--cream);}
+.said-k{font-size:14px;font-weight:600;color:var(--muted);margin-bottom:6px;}
+.said-v{font-size:16px;line-height:1.5;color:var(--cream);}
 .said-v.quote{font-style:italic;}
-.said-text{font-size:14px;line-height:1.75;color:var(--cream);padding:16px 20px 18px;border-top:1px solid var(--rule);}
+.said-text{font-size:16px;line-height:1.75;color:var(--cream);padding:16px 20px 18px;border-top:1px solid var(--rule);}
 
 /* BREAKDOWN */
 .breakdown{margin-bottom:32px;}
-.breakdown-label-top{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:6px;}
-.breakdown-note{font-size:12px;color:var(--muted);line-height:1.5;margin-bottom:16px;}
+.breakdown-label-top{font-size:14px;font-weight:600;color:var(--muted);margin-bottom:6px;}
+.breakdown-note{font-size:14px;color:var(--muted);line-height:1.5;margin-bottom:16px;}
 .breakdown-row{display:flex;align-items:center;gap:14px;margin-bottom:12px;}
-.breakdown-name{width:96px;font-size:13px;color:var(--muted);flex-shrink:0;}
+.breakdown-name{width:104px;font-size:15px;color:var(--muted);flex-shrink:0;}
 .breakdown-track{flex:1;height:6px;background:var(--rule);border-radius:3px;overflow:hidden;}
 .breakdown-fill{height:100%;background:var(--slate);border-radius:3px;transition:width .8s ease;width:0%;}
 .breakdown-row.primary .breakdown-name{color:var(--cream);font-weight:600;}
 .breakdown-row.primary .breakdown-fill{background:var(--amber);}
-.breakdown-count{width:44px;text-align:right;font-size:12px;color:var(--muted);flex-shrink:0;}
-.breakdown-tag{display:inline-block;font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--amber);border:1px solid rgba(232,147,42,.35);border-radius:10px;padding:1px 6px;margin-top:3px;white-space:nowrap;}
+.breakdown-count{width:44px;text-align:right;font-size:14px;color:var(--muted);flex-shrink:0;}
+.breakdown-tag{display:inline-block;font-size:12px;font-weight:700;color:var(--amber);border:1px solid rgba(168,50,28,.35);border-radius:10px;padding:1px 6px;margin-top:3px;white-space:nowrap;}
 
-.result-insight-label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--amber);margin-bottom:10px;}
-.result-insight{font-size:15px;line-height:1.75;color:var(--cream);margin-bottom:28px;padding-left:16px;border-left:2px solid var(--amber);}
-.result-blindspot-label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:10px;}
-.result-blindspot{font-size:15px;line-height:1.75;color:var(--cream);margin-bottom:28px;padding-left:16px;border-left:2px solid var(--slate);}
-.result-cost-label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--amber);margin-bottom:10px;}
-.result-cost{font-size:14px;line-height:1.7;color:var(--cream);margin-bottom:28px;background:rgba(232,147,42,.06);border:1px solid rgba(232,147,42,.15);border-radius:var(--r);padding:18px 20px;}
+.result-insight-label{font-size:14px;font-weight:600;color:var(--amber);margin-bottom:10px;}
+.result-insight{font-size:16px;line-height:1.75;color:var(--cream);margin-bottom:28px;padding-left:16px;border-left:2px solid var(--amber);}
+.result-blindspot-label{font-size:14px;font-weight:600;color:var(--muted);margin-bottom:10px;}
+.result-blindspot{font-size:16px;line-height:1.75;color:var(--cream);margin-bottom:28px;padding-left:16px;border-left:2px solid var(--slate);}
+.result-cost-label{font-size:14px;font-weight:600;color:var(--amber);margin-bottom:10px;}
+.result-cost{font-size:16px;line-height:1.7;color:var(--cream);margin-bottom:28px;background:rgba(168,50,28,.06);border:1px solid rgba(168,50,28,.15);border-radius:var(--r);padding:18px 20px;}
 .result-secondary-section{margin-bottom:32px;padding-top:24px;border-top:1px solid var(--rule);}
-.result-secondary-label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:12px;}
-.result-secondary-h{font-family:'Fraunces',serif;font-size:19px;font-weight:600;color:var(--cream);margin-bottom:8px;letter-spacing:-.01em;}
-.result-secondary-text{font-size:14px;line-height:1.7;color:var(--muted);}
-.result-tip-label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:10px;}
-.result-tip{font-size:14px;line-height:1.7;color:var(--muted);margin-bottom:32px;}
+.result-secondary-label{font-size:14px;font-weight:600;color:var(--muted);margin-bottom:12px;}
+.result-secondary-h{font-family:'Fraunces',serif;font-size:19px;font-weight:500;color:var(--cream);margin-bottom:8px;letter-spacing:-.01em;}
+.result-secondary-text{font-size:16px;line-height:1.7;color:var(--muted);}
+.result-tip-label{font-size:14px;font-weight:600;color:var(--muted);margin-bottom:10px;}
+.result-tip{font-size:16px;line-height:1.7;color:var(--muted);margin-bottom:32px;}
 
 /* OPT-IN */
-.optin{background:rgba(232,147,42,.07);border:1px solid rgba(232,147,42,.25);border-radius:var(--r);padding:28px 32px;margin-bottom:20px;}
-.optin-label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--amber);margin-bottom:10px;}
-.optin-h{font-family:'Fraunces',serif;font-size:22px;font-weight:600;color:var(--cream);margin-bottom:8px;letter-spacing:-.01em;}
-.optin-s{font-size:14px;line-height:1.7;color:var(--muted);margin-bottom:20px;}
+.optin{background:#F1E8D6;border:1px solid rgba(168,50,28,.25);border-radius:var(--r);padding:28px 32px;margin-bottom:20px;}
+.optin-label{font-size:14px;font-weight:600;color:var(--amber);margin-bottom:10px;}
+.optin-h{font-family:'Fraunces',serif;font-size:22px;font-weight:500;color:var(--cream);margin-bottom:8px;letter-spacing:-.01em;}
+.optin-s{font-size:16px;line-height:1.7;color:var(--muted);margin-bottom:20px;}
 .optin-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;}
 .optin-field.full{grid-column:1 / -1;}
-.optin-field label{display:block;font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:6px;}
-.optin-field input{width:100%;background:rgba(255,255,255,.05);border:1px solid var(--rule);border-radius:8px;padding:11px 14px;font-family:inherit;font-size:14px;color:var(--cream);}
-.optin-field input:focus{outline:none;border-color:rgba(232,147,42,.5);}
-.optin-field input::placeholder{color:rgba(255,255,255,.22);}
-.optin-note{font-size:12px;color:var(--amber);min-height:18px;margin-bottom:10px;}
-.optin-fine{font-size:12px;color:var(--muted);margin-top:12px;}
-.optin-done{font-size:15px;line-height:1.75;color:var(--cream);}
+.optin-field label{display:block;font-size:14px;font-weight:600;color:var(--muted);margin-bottom:6px;}
+.optin-field input{width:100%;background:#fff;border:1px solid var(--field);border-radius:8px;padding:11px 14px;font-family:inherit;font-size:16px;color:var(--cream);}
+.optin-field input:focus{outline:none;border-color:rgba(168,50,28,.5);}
+.optin-field input::placeholder{color:#75634F;}
+.optin-note{font-size:14px;color:var(--amber);min-height:18px;margin-bottom:10px;}
+.optin-fine{font-size:14px;color:var(--muted);margin-top:12px;}
+.optin-done{font-size:16px;line-height:1.75;color:var(--cream);}
 .optin-done a{color:var(--amber);}
 .optin-sign{font-family:'Fraunces',serif;font-style:italic;font-size:17px;color:var(--amber);margin-top:10px;}
 
-.result-cta{background:linear-gradient(135deg,var(--bg) 0%,#1a1a1a 100%);border:1px solid rgba(232,147,42,.2);border-radius:var(--r);padding:28px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;}
-.result-cta-h{font-family:'Fraunces',serif;font-size:18px;font-weight:600;color:var(--cream);margin-bottom:6px;}
-.result-cta-s{font-size:13px;color:var(--muted);line-height:1.5;}
+.result-cta{background:#F1E8D6;border:1px solid rgba(168,50,28,.2);border-radius:var(--r);padding:28px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;}
+.result-cta-h{font-family:'Fraunces',serif;font-size:18px;font-weight:500;color:var(--cream);margin-bottom:6px;}
+.result-cta-s{font-size:15px;color:var(--muted);line-height:1.5;}
 .hidden{display:none!important}
+
+/* EMBEDDED ON THE HOMEPAGE */
+.embed .hdr,.embed .progress-bar{display:none}
+.embed body{min-height:0;background:transparent}
+.embed .main{display:block;padding:4px!important}
+.embed .card{max-width:none}
+.embed .q-text{margin-bottom:24px}.embed .options{margin-bottom:24px}
+.embed.result .main{padding:28px 24px 48px!important}
+.embed.result .card{max-width:620px;margin:0 auto}
 
 @media(max-width:600px){
   .hdr{padding:16px 20px}
@@ -144,7 +154,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--cream);mi
   .result-top,.result-body{padding:24px 20px}
   .result-cta,.optin{padding:20px}
   .intro-meta{flex-direction:column;gap:12px}
-  .breakdown-name{width:78px;font-size:12px;}
+  .breakdown-name{width:92px;}
   .said-grid,.optin-fields{grid-template-columns:1fr}
 }
 </style>
@@ -152,9 +162,9 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--cream);mi
 <body>
 <header class="hdr">
   <a class="logo" href="index.html">
-    <img src="assets/loam-logo.png" alt="Loam Strategy" class="logo-img">
+    <img src="assets/loam-mark.png" alt=""><span><b>LOAM</b><span>STRATEGY</span></span>
   </a>
-  <span class="hdr-right">Blind Spot Assessment</span>
+  <span class="hdr-right">Blind Spot Quiz</span>
 </header>
 <div class="progress-bar"><div class="progress-fill" id="prog"></div></div>
 
@@ -163,16 +173,16 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--cream);mi
 
     <!-- INTRO -->
     <div id="screen-intro">
-      <div class="intro-eyebrow">Free · 3 to 4 Minutes</div>
+      <div class="intro-eyebrow">Free · 3 minutes</div>
       <h1 class="intro-title">What's actually<br><strong>holding your business back?</strong></h1>
-      <p class="intro-body">This isn't a personality quiz. It's built from the same discovery process we use with paying clients, boiled down to twelve questions that get past the surface. You'll walk away with an honest read on what's costing you the most time, money, or momentum right now. And whether it's the thing you think it is.</p>
+      <p class="intro-body">This isn't a personality quiz. It's twelve questions that get past the surface. You'll walk away with an honest read on what's costing you the most time, money, or momentum right now. And whether it's the thing you think it is.</p>
       <div class="intro-meta">
         <div class="meta-item"><div class="meta-dot"></div>12 questions</div>
-        <div class="meta-item"><div class="meta-dot"></div>3 to 4 minutes</div>
+        <div class="meta-item"><div class="meta-dot"></div>3 minutes</div>
         <div class="meta-item"><div class="meta-dot"></div>No email needed to see your result</div>
       </div>
       <button class="btn" onclick="startQuiz()">
-        Take the Assessment
+        Start the Quiz
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
       </button>
     </div>
@@ -231,7 +241,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--cream);mi
             <div id="optin-form">
               <div class="optin-label">Optional · Want a Second Set of Eyes?</div>
               <div class="optin-h">A real person will read your answers.</div>
-              <div class="optin-s">Leave your email and we'll go through all twelve of your answers and send you one personal observation within two business days. Not a newsletter. Not a drip campaign. A real person, writing back.</div>
+              <div class="optin-s">Leave your email and I'll go through all twelve of your answers and send you one personal observation within two business days. Not a newsletter. Not a drip campaign. A real person, writing back.</div>
               <div class="optin-fields">
                 <div class="optin-field">
                   <label for="optin-name">First name</label>
@@ -247,8 +257,8 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--cream);mi
                 </div>
               </div>
               <div class="optin-note" id="optin-note"></div>
-              <button class="btn" id="optin-btn" onclick="submitOptin()">Send Us My Answers →</button>
-              <div class="optin-fine">We'll only use your email to reply to you.</div>
+              <button class="btn" id="optin-btn" onclick="submitOptin()">Send My Answers to Mike →</button>
+              <div class="optin-fine">I'll only use your email to reply to you.</div>
             </div>
             <div id="optin-done" class="hidden">
               <div class="optin-label">Got It</div>
@@ -260,7 +270,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--cream);mi
           <div class="result-cta">
             <div class="result-cta-text">
               <div class="result-cta-h">Want the full picture?</div>
-              <div class="result-cta-s">The full Business Assessment goes deeper into your tools, processes, blind spots, and a plan. Includes a 60-minute session with <span data-lead>Mike</span>.</div>
+              <div class="result-cta-s">The full Business Assessment goes deeper into your tools, processes, blind spots, and a plan. Includes a 60-minute session with me.</div>
             </div>
             <button class="btn" onclick="goToAssessment()">
               Get the Full Assessment →
@@ -604,7 +614,7 @@ function showResult() {
     : L[s.primary];
   let saidText;
   if (s.match && !s.tie) {
-    saidText = `Your other answers agree with you. You're seeing this one clearly, which puts you ahead of most owners we talk to. So the real question isn't what the problem is. It's why it's still here when you already know about it. That's usually where the blind spot is hiding.`;
+    saidText = `Your other answers agree with you. You're seeing this one clearly, which puts you ahead of most owners I talk to. So the real question isn't what the problem is. It's why it's still here when you already know about it. That's usually where the blind spot is hiding.`;
   } else if (s.match && s.tie) {
     const other = s.tops.filter(c => c !== s.stated).map(c => L[c].toLowerCase()).join(' and ');
     saidText = `Your answers back you up, but only halfway. ${L[s.stated]} scored the same as ${other}. You named one. Your week is telling a story about both, and the one you didn't name is the one most likely to sneak up on you.`;
@@ -706,7 +716,7 @@ async function submitOptin() {
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { note.textContent = 'Please enter a valid email address.'; return; }
   note.textContent = '';
   btn.disabled = true;
-  btn.textContent = 'Sending…';
+  btn.textContent = 'Sending';
 
   const contact = { name, email, business: biz };
   saveQuiz(contact);
@@ -732,14 +742,14 @@ async function submitOptin() {
 
   const done = document.getElementById('optin-done-text');
   if (sent) {
-    done.textContent = `Thanks, ${name}. Your answers are on their way to us. Watch your inbox at ${email} over the next two business days.`;
+    done.textContent = `Thanks, ${name}. Your answers are on their way to me. Watch your inbox at ${email} over the next two business days.`;
   } else {
     done.innerHTML = '';
-    done.append(`That didn't go through, and that's on our end, not yours. Email us at `);
+    done.append(`That didn't go through, and that's on my end, not yours. Email me at `);
     const a = document.createElement('a');
     a.href = `mailto:${MIKE_EMAIL}?subject=${encodeURIComponent('My quiz result')}&body=${encodeURIComponent(resultSummary(lastResult))}`;
     a.textContent = MIKE_EMAIL;
-    done.append(a, ` and we'll take it from there.`);
+    done.append(a, ` and I'll take it from there.`);
   }
   document.getElementById('optin-form').classList.add('hidden');
   document.getElementById('optin-done').classList.remove('hidden');
@@ -755,6 +765,23 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Enter' && selected !== null) nextQuestion();
   if (['1','2','3','4'].includes(e.key)) selectOpt(parseInt(e.key) - 1);
 });
+
+// ── EMBEDDED ON THE HOMEPAGE ────────────────────────────
+// index.html shows this page in a frame as quiz.html?embed=1. Skips the
+// intro, reports its height, and tells the homepage when the result is
+// ready. Questions, scoring and email are the same code either way.
+if (window.parent !== window && new URLSearchParams(window.location.search).get('embed') === '1') {
+  const root = document.documentElement;
+  const tell = (type, extra) => window.parent.postMessage({ loamQuiz: type, ...extra }, window.location.origin);
+  root.classList.add('embed');
+  const showFull = showResult;
+  showResult = function () { showFull(); root.classList.add('result'); tell('result'); };
+  goToAssessment = function () { window.top.location.href = 'assessment.html' + (IS_TEST ? '?test=true' : ''); };
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') tell('escape'); });
+  startQuiz();
+  new ResizeObserver(() => tell('height', { height: Math.ceil(document.querySelector('.main').getBoundingClientRect().height) })).observe(document.querySelector('.main'));
+  tell('ready');
+}
 </script>
 </body>
 </html>

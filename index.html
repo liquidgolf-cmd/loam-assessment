@@ -1,690 +1,186 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Loam Strategy — Business Clarity for Small Business</title>
-<meta name="description" content="Find out what's actually holding your business back. A free quiz, a paid deep-dive assessment, and a 60-minute strategy session.">
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Get Your Evenings Back. Keep the Personal Touch. | Loam Strategy</title>
+<meta name="description" content="I help small business owners find what they can't see from inside their own business, then put AI to work on the busywork. Start with a free 3-minute quiz.">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;1,9..144,300;1,9..144,600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=DM+Sans:wght@400;500;600&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
 <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --background:hsl(220,15%,16%);
-  --card:hsl(220,15%,20%);
-  --card-elevated:hsl(220,14%,24%);
-  --foreground:hsl(210,20%,92%);
-  --muted-foreground:hsl(220,10%,55%);
-  --primary:hsl(33,42%,48%);
-  --primary-hover:hsl(33,42%,40%);
-  --primary-dim:hsl(33 42% 48% / 0.12);
-  --primary-border:hsl(33 42% 48% / 0.25);
-  --section-light:hsl(210,16%,91%);
-  --text-on-light:hsl(220,15%,16%);
-  --muted-on-light:hsl(220,10%,42%);
-  --rule:hsl(210 20% 92% / 0.08);
-  --rule-strong:hsl(210 20% 92% / 0.14);
-  --ink:var(--background);
-  --ink2:var(--card);
-  --ink3:var(--card-elevated);
-  --bg:var(--background);
-  --bg2:var(--card);
-  --bg3:var(--card-elevated);
-  --cream:var(--foreground);
-  --cream2:hsl(210,14%,85%);
-  --amber:var(--primary);
-  --amber-dim:var(--primary-dim);
-  --amber-border:var(--primary-border);
-  --muted:var(--muted-foreground);
-  --muted-dark:var(--muted-on-light);
-  --rule-cream:hsl(220 15% 16% / 0.1);
-  --slate:#3D5A73;
-  --slate-dim:hsl(220 15% 55% / 0.15);
-  --r:12px;--r-lg:18px;
-}
-
-html{scroll-behavior:smooth}
-body{font-family:'DM Sans',sans-serif;background:var(--ink);color:var(--cream);overflow-x:hidden;}
-
-/* ── NAV ── */
-nav{
-  position:fixed;top:0;left:0;right:0;z-index:100;
-  padding:18px 48px;
-  display:flex;align-items:center;justify-content:space-between;
-  background:hsl(220 15% 16% / 0);
-  transition:background .4s,border-color .4s;
-  border-bottom:1px solid transparent;
-}
-nav.scrolled{background:hsl(220 15% 16% / 0.95);backdrop-filter:blur(12px);border-color:var(--rule);}
-.nav-logo{display:flex;align-items:center;text-decoration:none;}
-.nav-logo-img{height:36px;width:auto;display:block;}
-.nav-links{display:flex;align-items:center;gap:32px;}
-.nav-link{font-size:13px;color:var(--muted);text-decoration:none;transition:color .2s;font-weight:400;}
-.nav-link:hover{color:var(--cream);}
-.nav-cta{background:var(--amber);color:var(--ink);font-family:'DM Sans',sans-serif;font-size:13px;font-weight:600;padding:9px 20px;border-radius:var(--r);border:none;cursor:pointer;text-decoration:none;transition:all .2s;}
-.nav-cta:hover{background:var(--primary-hover);transform:translateY(-1px);}
-
-/* ── HERO ── */
-.hero{
-  min-height:100vh;
-  display:flex;flex-direction:column;align-items:center;justify-content:center;
-  padding:120px 24px 80px;
-  text-align:center;
-  position:relative;
-  overflow:hidden;
-}
-.hero::before{
-  content:'';position:absolute;inset:0;
-  background:radial-gradient(ellipse 80% 60% at 50% 40%, hsl(33 42% 48% / 0.07) 0%, transparent 70%);
-  pointer-events:none;
-}
-.hero-eyebrow{
-  display:inline-flex;align-items:center;gap:8px;
-  font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;
-  color:var(--amber);margin-bottom:28px;
-  border:1px solid var(--amber-border);
-  padding:6px 16px;border-radius:20px;
-  background:var(--amber-dim);
-}
-.hero-eyebrow-dot{width:5px;height:5px;border-radius:50%;background:var(--amber);}
-.hero-title{
-  font-family:'Fraunces',serif;
-  font-size:clamp(44px,8vw,88px);
-  line-height:1.0;letter-spacing:-.03em;
-  color:var(--cream);
-  margin-bottom:24px;
-  max-width:860px;
-}
-.hero-title .light{font-weight:300;}
-.hero-title .bold-italic{font-weight:600;font-style:italic;color:var(--amber);}
-.hero-sub{
-  font-size:clamp(16px,2.5vw,20px);
-  line-height:1.7;color:var(--muted);
-  max-width:520px;margin:0 auto 48px;font-weight:300;
-}
-.hero-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center;}
-.btn-primary{
-  display:inline-flex;align-items:center;gap:10px;
-  background:var(--amber);color:var(--ink);
-  font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;
-  padding:16px 32px;border-radius:var(--r);border:none;cursor:pointer;
-  text-decoration:none;transition:all .25s;
-  box-shadow:0 4px 24px hsl(33 42% 48% / 0.3);
-}
-.btn-primary:hover{background:var(--primary-hover);transform:translateY(-2px);box-shadow:0 8px 32px hsl(33 42% 48% / 0.4);}
-.btn-ghost{
-  display:inline-flex;align-items:center;gap:8px;
-  background:transparent;color:var(--muted);
-  font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;
-  padding:14px 24px;border-radius:var(--r);
-  border:1px solid var(--rule);cursor:pointer;
-  text-decoration:none;transition:all .2s;
-}
-.btn-ghost:hover{color:var(--cream);border-color:rgba(255,255,255,.2);}
-.hero-proof{
-  margin-top:64px;
-  font-size:12px;color:rgba(255,255,255,.2);
-  text-transform:uppercase;letter-spacing:.1em;font-weight:500;
-}
-
-/* ── SECTION WRAPPER ── */
-.section{padding:100px 24px;}
-.section-inner{max-width:1020px;margin:0 auto;}
-.section-eyebrow{
-  font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;
-  color:var(--amber);margin-bottom:16px;
-}
-.section-title{
-  font-family:'Fraunces',serif;
-  font-size:clamp(32px,5vw,52px);
-  font-weight:300;line-height:1.1;
-  letter-spacing:-.02em;color:var(--cream);
-  margin-bottom:16px;
-}
-.section-title strong{font-weight:600;}
-.section-body{
-  font-size:17px;line-height:1.75;
-  color:var(--muted);max-width:540px;font-weight:300;
-}
-.divider{border:none;border-top:1px solid var(--rule);margin:0;}
-
-/* ── THE JOURNEY (signature path element) ── */
-.journey-section{background:var(--ink2);padding:100px 24px;}
-.journey-inner{max-width:1020px;margin:0 auto;}
-.journey-header{text-align:center;margin-bottom:72px;}
-
-.path-wrap{position:relative;display:flex;align-items:flex-start;gap:0;}
-.path-step{flex:1;position:relative;opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease;}
-.path-step.visible{opacity:1;transform:translateY(0);}
-.path-step:nth-child(2){transition-delay:.15s;}
-.path-step:nth-child(3){transition-delay:.3s;}
-
-.path-connector{
-  position:absolute;top:20px;left:calc(50% + 28px);
-  width:calc(100% - 56px);height:1px;
-  background:linear-gradient(90deg, var(--amber) 0%, hsl(33 42% 48% / 0.2) 100%);
-  z-index:0;
-}
-.path-step:last-child .path-connector{display:none;}
-
-.path-node{
-  width:40px;height:40px;border-radius:50%;
-  border:2px solid var(--amber);
-  background:var(--ink2);
-  display:flex;align-items:center;justify-content:center;
-  margin:0 auto 20px;
-  font-family:'Fraunces',serif;font-size:15px;font-weight:600;
-  color:var(--amber);position:relative;z-index:1;
-}
-.path-step.free .path-node{background:var(--amber);color:var(--ink);}
-
-.path-card{
-  background:var(--ink3);border:1px solid var(--rule);
-  border-radius:var(--r-lg);padding:24px 20px;
-  text-align:left;margin:0 8px;
-  transition:border-color .2s,transform .2s;
-}
-.path-step:hover .path-card{border-color:var(--amber-border);transform:translateY(-3px);}
-
-.path-badge{
-  display:inline-flex;align-items:center;gap:5px;
-  font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;
-  padding:4px 10px;border-radius:20px;margin-bottom:14px;
-}
-.badge-free{background:var(--amber-dim);color:var(--amber);border:1px solid var(--amber-border);}
-.badge-paid{background:var(--slate-dim);color:hsl(210,20%,72%);border:1px solid hsl(220 15% 55% / 0.25);}
-.badge-session{background:rgba(255,255,255,.05);color:rgba(255,255,255,.5);border:1px solid var(--rule);}
-.badge-ongoing{background:rgba(255,255,255,.03);color:rgba(255,255,255,.35);border:1px solid rgba(255,255,255,.06);}
-
-.path-name{
-  font-family:'Fraunces',serif;font-size:18px;font-weight:600;
-  color:var(--cream);margin-bottom:8px;letter-spacing:-.01em;
-}
-.path-desc{font-size:13px;line-height:1.65;color:var(--muted);margin-bottom:18px;}
-.path-detail{display:flex;flex-direction:column;gap:6px;margin-bottom:18px;}
-.path-detail-row{display:flex;align-items:flex-start;gap:8px;font-size:12px;color:rgba(255,255,255,.4);}
-.path-detail-dot{width:4px;height:4px;border-radius:50%;background:var(--amber);flex-shrink:0;margin-top:5px;}
-.path-price{
-  font-family:'Fraunces',serif;font-size:22px;font-weight:600;
-  color:var(--cream);letter-spacing:-.02em;
-}
-.path-price-sub{font-size:11px;color:var(--muted);font-weight:400;margin-left:4px;}
-.path-link{
-  display:block;margin-top:16px;
-  font-size:13px;font-weight:600;color:var(--amber);
-  text-decoration:none;
-  display:flex;align-items:center;gap:6px;
-  transition:gap .2s;
-}
-.path-step:hover .path-link{gap:10px;}
-
-/* ── HOW IT WORKS ── */
-.how-section{background:var(--section-light);color:var(--text-on-light);padding:100px 24px;}
-.how-section .section-title{color:var(--text-on-light);}
-.how-section .section-body{color:var(--muted-dark);}
-.how-section .section-eyebrow{color:var(--amber);}
-.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:52px;}
-.step-card{padding:32px 28px;background:hsl(210,20%,96%);border-radius:var(--r-lg);box-shadow:0 2px 20px hsl(220 15% 16% / 0.06);}
-.step-card.free{border:1px solid var(--amber-border);}
-.step-card .path-badge{margin-bottom:12px;display:inline-block;}
-.step-icon{font-size:28px;margin-bottom:16px;}
-.step-num{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--amber);margin-bottom:8px;}
-.step-title{font-family:'Fraunces',serif;font-size:20px;font-weight:600;color:var(--text-on-light);margin-bottom:10px;letter-spacing:-.01em;}
-.step-body{font-size:14px;line-height:1.7;color:var(--muted-on-light);}
-
-/* ── ABOUT MIKE ── */
-.mike-section{background:var(--ink);padding:100px 24px;}
-.mike-inner{max-width:1020px;margin:0 auto;display:grid;grid-template-columns:1fr 380px;gap:60px;align-items:center;}
-.mike-text{}
-.mike-quote{
-  font-family:'Fraunces',serif;
-  font-size:clamp(22px,3.5vw,32px);
-  font-weight:300;font-style:italic;
-  line-height:1.35;color:var(--cream);
-  margin-bottom:28px;letter-spacing:-.01em;
-}
-.mike-quote strong{font-weight:600;font-style:normal;color:var(--amber);}
-.mike-bio{font-size:15px;line-height:1.75;color:var(--muted);margin-bottom:28px;}
-.mike-credentials{display:flex;flex-direction:column;gap:10px;}
-.mike-cred{display:flex;align-items:flex-start;gap:10px;font-size:13px;color:var(--muted);}
-.cred-dot{width:4px;height:4px;border-radius:50%;background:var(--amber);flex-shrink:0;margin-top:6px;}
-.mike-card{
-  background:var(--ink2);border:1px solid var(--rule);
-  border-radius:var(--r-lg);padding:36px;
-  display:flex;flex-direction:column;gap:20px;
-}
-.mike-card-top{display:flex;align-items:center;gap:16px;}
-.mike-photo{display:block;width:100%;height:auto;aspect-ratio:4/4.4;object-fit:cover;object-position:center 20%;border-radius:12px;margin-bottom:-4px;}
-.mike-avatar{
-  width:64px;height:64px;border-radius:12px;
-  background:linear-gradient(135deg,var(--amber) 0%,var(--primary-hover) 100%);
-  display:flex;align-items:center;justify-content:center;
-  font-family:'Fraunces',serif;font-size:28px;color:var(--ink);font-weight:600;
-  flex-shrink:0;
-}
-.mike-card-name{font-family:'Fraunces',serif;font-size:18px;font-weight:600;color:var(--cream);}
-.mike-card-role{font-size:12px;color:var(--muted);margin-top:2px;}
-.mike-card-stat{border-top:1px solid var(--rule);padding-top:16px;display:flex;gap:24px;}
-.stat-item{}
-.stat-num{font-family:'Fraunces',serif;font-size:28px;font-weight:600;color:var(--amber);line-height:1;}
-.stat-label{font-size:11px;color:var(--muted);margin-top:3px;}
-
-/* ── FAQ ── */
-.faq-section{background:var(--ink2);padding:100px 24px;}
-.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:52px;}
-.faq-item{background:var(--ink3);border:1px solid var(--rule);border-radius:var(--r);padding:24px;}
-.faq-q{font-size:15px;font-weight:600;color:var(--cream);margin-bottom:10px;letter-spacing:-.01em;}
-.faq-a{font-size:14px;line-height:1.7;color:var(--muted);}
-
-/* ── FINAL CTA ── */
-.cta-section{
-  background:var(--ink);padding:120px 24px;text-align:center;
-  position:relative;overflow:hidden;
-}
-.cta-section::before{
-  content:'';position:absolute;inset:0;
-  background:radial-gradient(ellipse 70% 50% at 50% 100%,hsl(33 42% 48% / 0.08) 0%,transparent 70%);
-  pointer-events:none;
-}
-.cta-title{
-  font-family:'Fraunces',serif;
-  font-size:clamp(36px,6vw,64px);
-  font-weight:300;letter-spacing:-.03em;
-  line-height:1.05;color:var(--cream);
-  margin-bottom:20px;max-width:700px;margin-left:auto;margin-right:auto;
-}
-.cta-title em{font-style:italic;font-weight:600;color:var(--amber);}
-.cta-sub{font-size:17px;color:var(--muted);margin-bottom:44px;line-height:1.7;font-weight:300;}
-.cta-fine{font-size:12px;color:rgba(255,255,255,.2);margin-top:20px;}
-
-/* ── FOOTER ── */
-footer{background:var(--ink);border-top:1px solid var(--rule);padding:40px 48px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;}
-.footer-logo{display:flex;align-items:center;gap:10px;}
-.footer-name{font-size:14px;font-weight:500;color:rgba(255,255,255,.4);}
-.footer-links{display:flex;gap:24px;}
-.footer-link{font-size:12px;color:rgba(255,255,255,.25);text-decoration:none;transition:color .2s;}
-.footer-link:hover{color:rgba(255,255,255,.5);}
-
-/* ── SCROLL REVEAL ── */
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease;}
-.reveal.visible{opacity:1;transform:translateY(0);}
-.reveal-delay-1{transition-delay:.1s;}
-.reveal-delay-2{transition-delay:.2s;}
-.reveal-delay-3{transition-delay:.3s;}
-
-/* ── WHY LOAM ── */
-.loam-section{background:hsl(220,15%,13%);padding:100px 24px;border-top:1px solid var(--rule);}
-.loam-inner{max-width:1020px;margin:0 auto;display:grid;grid-template-columns:1fr 400px;gap:64px;align-items:start;}
-.loam-story p{font-size:16px;line-height:1.8;color:var(--muted);margin-bottom:16px;font-weight:300;}
-.loam-story p.loam-turn{color:var(--cream);font-weight:400;}
-.loam-close{font-family:'Fraunces',serif;font-size:clamp(22px,3vw,28px);font-weight:300;font-style:italic;line-height:1.35;color:var(--cream);margin:28px 0 24px;letter-spacing:-.01em;}
-.loam-close strong{font-weight:600;font-style:normal;color:var(--amber);}
-.loam-links{display:flex;gap:24px;flex-wrap:wrap;}
-.loam-links a{font-size:14px;font-weight:600;color:var(--amber);text-decoration:none;}
-.loam-links a:hover{color:var(--cream);}
-.layers{display:flex;flex-direction:column;gap:8px;}
-.layers-cap{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:6px;}
-.layer{border-radius:14px;padding:18px 22px;color:#15181d;}
-.layer-name{font-family:'Fraunces',serif;font-size:19px;font-weight:600;letter-spacing:-.01em;margin-bottom:3px;}
-.layer-desc{font-size:14px;line-height:1.55;}
-.layer.growth{background:#80937A;border-radius:22px 22px 14px 14px;}
-.layer.topsoil{background:#E6DCC5;}
-.layer.subsoil{background:#C4AB85;}
-.layer.bedrock{background:#9A8263;}
-.layers-rule{margin-top:14px;font-size:14px;line-height:1.6;color:var(--cream);border-left:2px solid var(--amber);padding-left:14px;}
-.loam-name{margin-top:28px;padding-top:24px;border-top:1px solid var(--rule);font-size:15px;line-height:1.75;color:var(--muted);}
-.loam-name strong{color:var(--cream);font-weight:600;}
-@media(max-width:860px){
-  .loam-inner{grid-template-columns:1fr;gap:40px;}
-  .loam-section{padding:72px 20px;}
-}
-@media(max-width:768px){
-  nav{padding:16px 20px;}
-  .nav-links{display:none;}
-  .hero{padding:100px 20px 60px;}
-  .path-wrap{flex-direction:column;gap:0;}
-  .path-connector{display:none;}
-  .path-card{margin:0 0 12px;}
-  .steps-grid{grid-template-columns:1fr;}
-  .mike-inner{grid-template-columns:1fr;}
-  .faq-grid{grid-template-columns:1fr;}
-  footer{padding:28px 20px;}
-}
-</style>
-</head>
-<body>
-
-<!-- NAV -->
-<nav id="nav">
-  <a class="nav-logo" href="#">
-    <img src="assets/loam-logo.png" alt="Loam Strategy" class="nav-logo-img">
-  </a>
-  <div class="nav-links">
-    <a class="nav-link" href="#why-loam">Why Loam</a>
-    <a class="nav-link" href="#how-it-works">How it works</a>
-    <a class="nav-link" href="#journey">The path</a>
-    <a class="nav-link" href="#about">About</a>
-    <a class="nav-cta" href="quiz.html">Take the free quiz</a>
-  </div>
-</nav>
-
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-eyebrow"><div class="hero-eyebrow-dot"></div>Business Clarity · AI Strategy · Small Business</div>
-  <h1 class="hero-title">
-    <span class="light">You already know something</span><br>
-    <span class="bold-italic">isn't working.</span>
-  </h1>
-  <p class="hero-sub">Most small businesses don't have a strategy problem. They have a clarity problem. Let's find yours and fix it.</p>
-  <div class="hero-actions">
-    <a class="btn-primary" href="quiz.html">
-      Take the Free Quiz · 3 min
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-    </a>
-    <a class="btn-ghost" href="#journey">See how it works →</a>
-  </div>
-  <div class="hero-proof">Loam Strategy · Founded by Mike Hill · 20+ years in business strategy</div>
-</section>
-
-<hr class="divider">
-
-<!-- THE JOURNEY -->
-<section class="journey-section" id="journey">
-  <div class="journey-inner">
-    <div class="journey-header reveal">
-      <div class="section-eyebrow">The Path Forward</div>
-      <h2 class="section-title">Start free. Go as deep<br><strong>as you need to.</strong></h2>
-      <p class="section-body" style="margin:0 auto;text-align:center;">Every engagement starts with a question. The answer tells us where to go next.</p>
-    </div>
-
-    <div class="path-wrap">
-
-      <!-- STEP 1 -->
-      <div class="path-step free reveal reveal-delay-1">
-        <div class="path-node">1</div>
-        <div class="path-connector"></div>
-        <div class="path-card">
-          <div class="path-badge badge-free">Free · 3 min</div>
-          <div class="path-name">Business Clarity Quiz</div>
-          <div class="path-desc">Twelve questions. One honest result. Find out which of four blind spots is costing you the most right now.</div>
-          <div class="path-detail">
-            <div class="path-detail-row"><div class="path-detail-dot"></div>12 multiple choice questions</div>
-            <div class="path-detail-row"><div class="path-detail-dot"></div>Instant personalized result</div>
-            <div class="path-detail-row"><div class="path-detail-dot"></div>One action you can take this week</div>
-          </div>
-          <div class="path-price">Free<span class="path-price-sub">always</span></div>
-          <a class="path-link" href="quiz.html">Take the quiz →</a>
-        </div>
-      </div>
-
-      <!-- STEP 2 -->
-      <div class="path-step reveal reveal-delay-2">
-        <div class="path-node">2</div>
-        <div class="path-connector"></div>
-        <div class="path-card">
-          <div class="path-badge badge-paid">Paid Assessment + Session</div>
-          <div class="path-name">Full Assessment + 60-Min Session</div>
-          <div class="path-desc">A 30 to 45 minute conversation with our AI coach. Then we research your business the way a customer would, send your report within two business days, and walk through it with you in a 60-minute session with <span data-lead>Mike</span>.</div>
-          <div class="path-detail">
-            <div class="path-detail-row"><div class="path-detail-dot"></div>AI Tools, Business Health, Brand Clarity, or all three</div>
-            <div class="path-detail-row"><div class="path-detail-dot"></div>We check your site, reviews, and competitors</div>
-            <div class="path-detail-row"><div class="path-detail-dot"></div>What it's costing you, with the math</div>
-            <div class="path-detail-row"><div class="path-detail-dot"></div>Tools worth trying, with real prices</div>
-            <div class="path-detail-row"><div class="path-detail-dot"></div>Now / Soon / Later plan, built together</div>
-          </div>
-          <div class="path-price">$500</div>
-          <a class="path-link" href="assessment.html">Start assessment →</a>
-        </div>
-      </div>
-
-      <!-- STEP 3 -->
-      <div class="path-step reveal reveal-delay-3">
-        <div class="path-node">3</div>
-        <div class="path-card">
-          <div class="path-badge badge-ongoing">Ongoing · Optional</div>
-          <div class="path-name">Implementation Support</div>
-          <div class="path-desc">For businesses that want ongoing help actually doing the things the plan identified. Weekly or biweekly with us.</div>
-          <div class="path-detail">
-            <div class="path-detail-row"><div class="path-detail-dot"></div>Weekly or biweekly check-ins</div>
-            <div class="path-detail-row"><div class="path-detail-dot"></div>Tool setup and AI implementation</div>
-            <div class="path-detail-row"><div class="path-detail-dot"></div>Accountability and momentum</div>
-          </div>
-          <div class="path-price">$500–$1,500<span class="path-price-sub">/mo</span></div>
-          <a class="path-link" href="mailto:loamstrategy@gmail.com">Get in touch →</a>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- HOW IT WORKS -->
-<section class="how-section" id="how-it-works">
-  <div class="section-inner">
-    <div class="reveal" style="max-width:560px;">
-      <div class="section-eyebrow">How It Works</div>
-      <h2 class="section-title">Three steps from<br><strong>stuck to clear.</strong></h2>
-      <p class="section-body">No long intake forms. No generic advice. A real conversation, real research, and a clear answer about what to do first.</p>
-    </div>
-    <div class="steps-grid">
-      <div class="step-card free reveal reveal-delay-1">
-        <div class="path-badge badge-free">Free · 3 min</div>
-        <div class="step-num">First</div>
-        <div class="step-title">Start with the Business Clarity Quiz</div>
-        <div class="step-body">Twelve questions. No fluff. Find out which blind spot is costing you the most time, money, or momentum, and one action you can take this week.</div>
-        <a class="path-link" href="quiz.html" style="margin-top:16px;display:inline-flex;">Take the quiz →</a>
-      </div>
-      <div class="step-card reveal reveal-delay-2">
-        <div class="step-num">Then</div>
-        <div class="step-title">A conversation, then the homework</div>
-        <div class="step-body">Our AI coach asks how your business really runs, whenever it suits you. It listens and doesn't pitch. Then we look at your business the way a customer would: your site, your reviews, your competitors.</div>
-      </div>
-      <div class="step-card reveal reveal-delay-3">
-        <div class="step-num">Then</div>
-        <div class="step-title">Your report in two business days</div>
-        <div class="step-body">What it's costing you, up front, with the math. What you're not seeing yet. Tools worth trying, with real prices. A Now / Soon / Later plan. Then a 60-minute session with <span data-lead>Mike</span> to pick what to do first.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- WHY LOAM -->
-<section class="loam-section" id="why-loam">
-  <div class="loam-inner">
-    <div class="loam-story reveal">
-      <div class="section-eyebrow">Why Loam</div>
-      <h2 class="section-title">Growth is a soil problem<br><strong>before it's a plant problem.</strong></h2>
-      <p>Two neighbors plant tomatoes the same weekend. Same seeds, same sun. By July one row is heavy with fruit and the other is yellow and thin.</p>
-      <p>The second neighbor treats what he can see. More water. Then fertilizer. Then the expensive fertilizer. The leaves stay yellow.</p>
-      <p>The first neighbor pushes a shovel into the bed and lifts out a slice of dirt. Six inches down it's packed clay. The roots can't breathe, so nothing poured on top ever reaches them.</p>
-      <p class="loam-turn">The plant was never the problem. Neither was the effort.</p>
-      <p>That's most of the businesses we sit down with. The yellow leaves are "we need more leads." The fertilizer is another ad campaign, another course, another AI tool. The clay is six inches down, in a layer you can't see from where you're standing.</p>
-      <div class="loam-close">We don't start with the fertilizer.<br><strong>We start with the shovel.</strong></div>
-      <div class="loam-links">
-        <a href="quiz.html">Start with the free quiz →</a>
-        <a href="assessment.html">See the full assessment →</a>
-      </div>
-    </div>
-    <div class="reveal reveal-delay-2">
-      <div class="layers-cap">What we look at</div>
-      <div class="layers">
-        <div class="layer growth"><div class="layer-name">The growth</div><div class="layer-desc">What everyone sees. Sales, customers, momentum, or the lack of it.</div></div>
-        <div class="layer topsoil"><div class="layer-name">Topsoil</div><div class="layer-desc">What customers touch. Your message, your reviews, how they find you and buy.</div></div>
-        <div class="layer subsoil"><div class="layer-name">Subsoil</div><div class="layer-desc">How the business really runs. Pricing, process, time, team, tools.</div></div>
-        <div class="layer bedrock"><div class="layer-name">Bedrock</div><div class="layer-desc">You. Your why, your beliefs, and what you think your work is worth.</div></div>
-      </div>
-      <div class="layers-rule">The problem usually shows up one layer above where it starts. Slow sales point to the message. The message points to pricing or time. Pricing often points to you.</div>
-      <div class="loam-name"><strong>Why the name?</strong> Loam is the richest soil there is: the right balance of everything a plant needs, so roots can take hold. Real growth doesn't come from what you add on top. It comes from getting the ground right underneath.</div>
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT MIKE -->
-<section class="mike-section" id="about">
-  <div class="mike-inner">
-    <div class="mike-text reveal">
-      <div class="section-eyebrow">Our Founder</div>
-      <div class="mike-quote">"Most businesses don't have a strategy problem. They have a <strong>clarity problem.</strong>"</div>
-      <p class="mike-bio">Mike Hill has spent 20+ years helping organizations simplify their message, fix their process, and figure out what to focus on. He's a brand strategist, storyteller, and problem-solver who leads with warmth and tells you the truth you need to hear, not the version that sounds good.</p>
-      <p class="mike-bio">Loam Strategy is built around one idea: that small businesses deserve the same quality of strategic thinking that big companies pay consultants millions for. Just without the fluff.</p>
-      <div class="mike-credentials">
-        <div class="mike-cred"><div class="cred-dot"></div>20+ years in marketing, design, and brand strategy</div>
-        <div class="mike-cred"><div class="cred-dot"></div>Founder of the HomeRun Method for business clarity</div>
-        <div class="mike-cred"><div class="cred-dot"></div>Faith, family, and community-driven. Always.</div>
-        <div class="mike-cred"><div class="cred-dot"></div>Grandfather, storyteller, and straight talker</div>
-      </div>
-    </div>
-    <div class="reveal reveal-delay-2">
-      <div class="mike-card">
-        <img class="mike-photo" src="assets/mike-hill.jpg" alt="Mike Hill, founder of Loam Strategy" width="760" height="950" loading="lazy">
-        <div>
-          <div class="mike-card-name">Mike Hill</div>
-          <div class="mike-card-role">Founder, Loam Strategy</div>
-        </div>
-        <div style="font-size:13px;line-height:1.7;color:var(--muted);border-top:1px solid var(--rule);padding-top:18px;">
-          "I built this process because I kept watching good businesses fail not because the owner didn't work hard, but because nobody ever sat down with them and helped them see what was actually going on."
-        </div>
-        <div class="mike-card-stat">
-          <div class="stat-item"><div class="stat-num">20+</div><div class="stat-label">Years in strategy</div></div>
-          <div class="stat-item"><div class="stat-num">100s</div><div class="stat-label">Businesses helped</div></div>
-          <div class="stat-item"><div class="stat-num">1</div><div class="stat-label">Honest conversation</div></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="faq-section">
-  <div class="section-inner">
-    <div class="reveal" style="max-width:500px;margin-bottom:52px;">
-      <div class="section-eyebrow">Common Questions</div>
-      <h2 class="section-title">What people<br><strong>usually ask.</strong></h2>
-    </div>
-    <div class="faq-grid">
-      <div class="faq-item reveal">
-        <div class="faq-q">Is the quiz really free?</div>
-        <div class="faq-a">Yes. Twelve questions, a few minutes, and a real result. No email required, no catch. If you want us to look at your answers personally, you can leave your email at the end. Your call.</div>
-      </div>
-      <div class="faq-item reveal reveal-delay-1">
-        <div class="faq-q">What's the difference between the quiz and the full assessment?</div>
-        <div class="faq-a">The quiz identifies your primary blind spot and gives you one action to take. The assessment goes deep: a conversation across several areas, real research on your business, a full report within two business days, and a 60-minute session with <span data-lead>Mike</span> to build your actual plan.</div>
-      </div>
-      <div class="faq-item reveal reveal-delay-1">
-        <div class="faq-q">What happens in the 60-minute session?</div>
-        <div class="faq-a">Your report lands in your inbox before the call, so you've had time to read it. We spend the hour walking through what came up, picking one or two things to focus on, and building a specific plan. You leave with something concrete.</div>
-      </div>
-      <div class="faq-item reveal reveal-delay-2">
-        <div class="faq-q">Do I need to be tech-savvy for the AI tools focus?</div>
-        <div class="faq-a">Not at all. That's the point. The assessment meets you where you are and recommends tools that fit your actual situation, not a wishlist of software you'll never use.</div>
-      </div>
-      <div class="faq-item reveal reveal-delay-2">
-        <div class="faq-q">Isn't this just a list of AI tools?</div>
-        <div class="faq-a">No. A tool on top of the wrong problem just gets you to the wrong place faster. We find what's actually costing you first, then show you which tools fit. Sometimes the fix is a tool. Sometimes it's a conversation you've been putting off.</div>
-      </div>
-      <div class="faq-item reveal reveal-delay-2">
-        <div class="faq-q">What does ongoing support look like?</div>
-        <div class="faq-a">Weekly or biweekly sessions where we help you actually implement what the plan called for: tool setup, process changes, accountability, and adjusting as you go. Priced based on scope.</div>
-      </div>
-      <div class="faq-item reveal reveal-delay-3">
-        <div class="faq-q">How do I know this is worth my time?</div>
-        <div class="faq-a">Start with the free quiz. Three minutes. If the result doesn't feel like it's describing your actual situation, nothing lost. If it does, you'll want to go further.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FINAL CTA -->
-<section class="cta-section">
-  <div class="reveal">
-    <div class="cta-title">The hardest part is admitting<br><em>something needs to change.</em></div>
-    <p class="cta-sub">You've already done that. The quiz takes three minutes.</p>
-    <div class="hero-actions">
-      <a class="btn-primary" href="quiz.html">
-        Take the Free Quiz
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-      </a>
-      <a class="btn-ghost" href="assessment.html">Go straight to the assessment →</a>
-    </div>
-    <div class="cta-fine">No email required for the quiz. Assessment includes your 60-min session with <span data-lead>Mike</span>.</div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <div class="footer-logo">
-    <img src="assets/loam-mark.png" alt="" style="width:26px;height:26px;display:block;">
-    <span class="footer-name">Loam Strategy © 2026</span>
-  </div>
-  <div class="footer-links">
-    <a class="footer-link" href="quiz.html">Free Quiz</a>
-    <a class="footer-link" href="assessment.html">Assessment</a>
-    <a class="footer-link" href="mailto:loamstrategy@gmail.com">Contact Us</a>
-  </div>
-</footer>
-
-<script>
-// Nav scroll effect
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 40);
-}, {passive:true});
-
-// Scroll reveal
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
-}, {threshold:0.15});
-document.querySelectorAll('.reveal, .path-step').forEach(el => observer.observe(el));
-</script>
+:root{--cream:#FBF5E9;--sand:#F1E8D6;--soil:#2F2219;--soft:#625040;--tomato:#A8321C;--tomato-d:#8C2815;--line:#DDD0B8;--line-d:#C9B998;--serif:'Fraunces',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font:400 18px/1.65 'DM Sans',system-ui,sans-serif;background:var(--cream);color:var(--soil);-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:3px solid var(--tomato);outline-offset:3px}
+.w{max-width:1160px;margin:auto;padding:0 32px}
+header{position:sticky;top:0;background:var(--cream);border-bottom:1px solid var(--line);z-index:5}
+header .w{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-family:'Montserrat',sans-serif;line-height:1}
+.brand img{width:36px;display:block}.brand b{display:block;font-size:19px;letter-spacing:.02em}.brand span span{font-size:11.5px;font-weight:500;letter-spacing:.075em}
+nav{display:flex;align-items:center;gap:32px;font-size:16px}nav a{text-decoration:none}nav a:not(.btn):hover{color:var(--tomato)}
+.btn{display:inline-block;background:var(--tomato);color:#fff;font-weight:600;font-size:17px;line-height:1.3;padding:16px 26px;border-radius:6px;text-decoration:none;transition:background .15s}
+.btn:hover{background:var(--tomato-d)}nav .btn{font-size:15px;padding:11px 18px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;text-wrap:balance}
+h1{font-size:clamp(44px,6.3vw,84px);line-height:1;letter-spacing:-.03em}
+h1 em{display:block;color:var(--tomato)}
+h2{font-size:clamp(31px,3.6vw,44px);line-height:1.15;letter-spacing:-.017em}
+h3{font-size:24px;line-height:1.25;font-weight:500;letter-spacing:-.008em}
+.hero{position:relative;background:#1E1510;color:#FFF6E8;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#1b120dE8 0%,#1b120dC9 34%,#1b120d66 58%,#1b120d00 82%)}
+.hero .w{position:relative;z-index:1;min-height:min(760px,calc(100vh - 76px));display:flex;align-items:center;padding-top:48px;padding-bottom:56px}
+.hero .copy{max-width:690px}.hero .sub{max-width:29em;font-size:18px;margin:22px 0 28px}.hero .for,.hero .sub,.hero .note{color:#EEDFCB}.hero h1{max-width:7.4em}.hero h1 em{color:#F6BE72}.hero .txt:hover{color:#F6BE72}.hero :focus-visible{outline-color:#F6BE72}
+.start .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:center;padding-top:96px;padding-bottom:96px}.intro p{color:var(--soft);margin-top:18px}
+.for{color:var(--soft);font-weight:500;margin-bottom:18px}
+.sub{font-size:19px;color:var(--soft);margin:24px 0 32px;max-width:33em}
+.act .txt{margin-top:13px}.act{display:flex;align-items:flex-start;gap:26px;flex-wrap:wrap}.txt{font-weight:600;text-underline-offset:5px;text-decoration-thickness:1px}.txt:hover{color:var(--tomato)}
+.note{font-size:16px;color:var(--soft);margin-top:12px}
+.q{background:#fff;border:1px solid var(--line);border-radius:10px;padding:32px;box-shadow:0 1px 2px #2f221910,0 18px 44px -18px #2f22192e}
+.q small{font-size:15px;color:var(--soft)}.q h3{margin:8px 0 20px}
+.q a{display:block;text-decoration:none;font-size:16px;line-height:1.45;padding:14px 16px;border:1px solid var(--line);border-radius:6px;margin-top:10px;transition:border-color .15s,background .15s}
+.q a:hover{border-color:var(--tomato);background:var(--cream)}
+.story{background:var(--sand);padding:0 0 104px}.band{display:block;width:100%;height:clamp(260px,40vw,540px);object-fit:cover;object-position:50% 55%;margin-bottom:84px}
+.two{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px}.two p+p{margin-top:16px}.turn{font-family:var(--serif);font-size:23px;line-height:1.4}
+.layers{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:72px}
+.layers div{border-top:6px solid var(--c);padding-top:18px}.layers p{font-size:16px;line-height:1.55;color:var(--soft);margin-top:6px}
+.how{padding:104px 0}.lead{color:var(--soft);max-width:36em;margin-top:16px}
+.offers{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border-top:1px solid var(--line-d);border-bottom:1px solid var(--line-d)}
+.offers>div{padding:34px 32px 36px;display:flex;flex-direction:column}.offers>div+div{border-left:1px solid var(--line)}.offers>div:first-child{padding-left:0}.offers>div:last-child{padding-right:0}
+.offers .price{color:var(--soil);margin-top:0;font-family:var(--serif);font-size:30px;line-height:1.2;margin-bottom:20px}.price span{font:400 16px 'DM Sans',sans-serif;color:var(--soft)}
+.offers p{color:var(--soft);font-size:17px;margin:10px 0 24px}.offers a{margin-top:auto;align-self:flex-start}
+.book{background:var(--sand);padding:88px 0}.book .w{display:grid;grid-template-columns:300px 1fr;gap:72px;align-items:center;max-width:980px}.book img{width:100%;height:auto;display:block;border-radius:4px;box-shadow:0 2px 4px #2f221926,0 26px 50px -20px #2f221980}.book p{color:var(--soft);margin-top:18px;max-width:36em}.book .t b{font-family:var(--serif);font-weight:500;font-size:24px;color:var(--soil)}.book .soon{color:var(--tomato-d);font-weight:600}.book .btn{margin-top:26px}.faq{padding:96px 0}.qa{display:grid;grid-template-columns:1fr 1fr;gap:44px 72px;margin-top:48px}.qa h3{font-size:21px}.qa p{color:var(--soft);font-size:17px;margin-top:8px}
+.menu{display:none}
+#promo-bar{background:#F0DDB6;color:var(--soil);font-size:16px;line-height:1.45;font-weight:500;text-align:center;padding:10px 20px}#promo-bar a{font-weight:600;margin-left:10px;white-space:nowrap;text-underline-offset:3px}
+.about{border-top:1px solid var(--line);padding:92px 0}
+.about .w{display:grid;grid-template-columns:176px 1fr;gap:56px;align-items:start;max-width:980px}
+.about img{width:176px;height:208px;object-fit:cover;object-position:50% 22%;border-radius:6px;display:block}
+blockquote{font-family:var(--serif);font-size:clamp(22px,2.4vw,28px);line-height:1.42;letter-spacing:-.008em}
+.about h2{margin-bottom:4px}.about blockquote{font-size:22px;line-height:1.45;margin-top:34px;padding-top:30px;border-top:1px solid var(--line)}.about p.by{margin-top:14px}
+.about p{color:var(--soft);margin-top:20px;max-width:38em}.about p b{color:var(--soil);font-weight:600}
+.end{background:var(--soil);color:var(--cream);padding:96px 0}.end .w{display:flex;justify-content:space-between;align-items:center;gap:48px}
+.end p{color:#D8C9B4;margin-top:14px}.end .btn{background:var(--cream);color:var(--soil);flex-shrink:0}.end .btn:hover{background:#fff}
+footer{background:var(--soil);color:#D8C9B4;font-size:15px}.fl{display:flex;gap:24px;flex-wrap:wrap}.fl a{text-underline-offset:4px}.fl a:hover{color:#fff}footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;border-top:1px solid #57463a;padding-top:26px;padding-bottom:34px}
+#quiz{scroll-margin-top:96px}.q-label{background:var(--tomato);color:#fff;font-weight:600;font-size:18px;margin:-32px -32px 26px;padding:13px 32px;border-radius:9px 9px 0 0}.q [hidden],.q>[hidden]{display:none}
+.q-live iframe{display:block;width:100%;border:0;min-height:430px}.q-bar{display:none}
+.q-done p{color:var(--soft);margin:10px 0 22px}.retake{font:600 17px 'DM Sans',sans-serif;color:var(--soil);background:none;border:0;text-decoration:underline;text-underline-offset:5px;padding:12px 0;margin-left:24px;cursor:pointer}.q-done .btn{border:0;cursor:pointer}
+.q-live.open{position:fixed;inset:0;z-index:100;background:#1b120dcc;display:flex;align-items:center;justify-content:center;padding:28px}
+.open .q-panel{display:flex;flex-direction:column;width:100%;max-width:740px;height:100%;max-height:900px;background:var(--cream);border-radius:12px;overflow:hidden}
+.open .q-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 14px 12px 24px;border-bottom:1px solid var(--line);font-weight:600;font-size:16px}
+.q-close{font:600 16px 'DM Sans',sans-serif;color:var(--soil);background:#fff;border:1px solid var(--line-d);border-radius:6px;padding:10px 18px;min-height:44px;cursor:pointer}
+.q-live.open iframe{flex:1;min-height:0;height:auto!important}
+@media(max-width:600px){.q-label{margin:-24px -20px 20px;padding:12px 20px}.q-live.open{padding:0}.open .q-panel{max-height:none;border-radius:0}.retake{margin-left:0;display:block}}
+@media(max-width:960px){.hero:after{background:linear-gradient(90deg,#1b120dF0 0%,#1b120dD9 50%,#1b120d80 78%,#1b120d26 100%)}.hero .sub{max-width:25em}.start .w,.two{grid-template-columns:1fr;gap:48px}.layers{grid-template-columns:1fr 1fr}.offers{grid-template-columns:1fr}.offers>div,.offers>div:first-child{padding:30px 0}.offers>div+div{border-left:0;border-top:1px solid var(--line)}}
+@media(max-width:760px){header .w{height:auto;min-height:72px;flex-wrap:wrap;row-gap:12px;padding-top:12px;padding-bottom:12px}nav{flex-wrap:wrap;gap:4px 22px;padding-bottom:12px}
+.js .menu{display:block;font:600 16px 'DM Sans',sans-serif;color:var(--soil);background:none;border:1px solid var(--line-d);border-radius:6px;padding:10px 18px;min-height:44px;cursor:pointer}
+.js nav{display:none}.js.open nav{display:flex;flex-direction:column;align-items:stretch;gap:0;width:100%;padding-bottom:6px}.js.open nav a:not(.btn){padding:13px 0;border-top:1px solid var(--line);font-size:18px}.js.open nav .btn{margin-top:10px;text-align:center;font-size:17px;padding:14px}
+.qa{grid-template-columns:1fr;gap:32px}}
+@media(max-width:600px){.faq{padding:64px 0}#promo-bar{font-size:14px;padding:8px 16px}.w{padding:0 20px}.hero>img{height:220px;object-position:80% 72%}.hero:after{background:linear-gradient(180deg,#1b120d00 90px,#1b120d 218px)}.hero .w{min-height:0;padding-top:176px;padding-bottom:44px}.hero .for{margin-bottom:12px}.hero .sub{font-size:17px;margin:18px 0 24px}.start .w{padding-top:60px;padding-bottom:60px}.sub{font-size:18px}.q{padding:24px 20px}.story{padding-bottom:68px}.band{margin-bottom:52px;object-position:72% 50%}.how{padding:68px 0}.two{gap:28px}.layers{grid-template-columns:1fr;gap:24px;margin-top:48px}.book{padding:64px 0}.book .w{grid-template-columns:1fr;gap:36px}.book img{width:220px}.about{padding:64px 0}.about .w{grid-template-columns:1fr;gap:28px}.about img{width:112px;height:132px}.end{padding:68px 0}.end .w{flex-direction:column;align-items:flex-start;gap:30px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style></head><body>
+<header><div class="w"><a class="brand" href="#top"><img src="assets/loam-mark.png" alt=""><span><b>LOAM</b><span>STRATEGY</span></span></a><button class="menu" type="button" aria-expanded="false" aria-controls="nav" hidden>Menu</button><nav id="nav"><a href="#why">Why Loam</a><a href="#how">How it works</a><a href="#about">About</a><a href="#book">Book</a><a class="btn" href="#quiz">Take the free quiz</a></nav></div></header>
+<main id="top">
+<section class="hero"><img src="assets/hero-porch.jpg" width="2200" height="1238" fetchpriority="high" alt="A back porch table set for a family dinner at dusk"><div class="w"><div class="copy"><p class="for">For small business owners</p><h1>Get your evenings back. <em>Keep the personal touch.</em></h1>
+<p class="sub">The busywork piles up, and the real problem is hard to see from inside your own business. I'll help you find it, then figure out what AI can take off your plate and what should always stay human.</p>
+<div class="act"><div><a class="btn" href="#quiz">Take the Free Quiz · 3 min</a><p class="note">Twelve questions. No email needed.</p></div><a class="txt" href="#how">See how it works</a></div></div></div></section>
+<section class="start"><div class="w"><div class="intro"><h2>Start with one honest question.</h2><p>Hi, I'm Mike Hill. I've spent 20+ years helping people get unstuck, and I missed my own blind spot for most of them.</p></div><div class="q" id="quiz"><p class="q-label">Free 3-minute quiz</p><div class="q-first"><small>Question 1 of 12</small><h3>When you think about your typical work week, where does most of your time actually go?</h3>
+<a href="quiz.html">Doing the hands-on work myself, because if I don't do it, it doesn't get done</a><a href="quiz.html">Admin, emails, and keeping the day-to-day running</a><a href="quiz.html">Chasing new customers or trying to stay visible</a><a href="quiz.html">Jumping between priorities and hoping I'm working on the right one</a></div>
+<div class="q-done" hidden><h3>Your result is ready.</h3><p>Open it again any time while you're on this page.</p><button class="btn" type="button" id="see-result">See my result</button><button class="retake" type="button">Retake the quiz</button></div>
+<div class="q-live" hidden><div class="q-panel"><div class="q-bar"><span>Your Blind Spot Quiz result</span><button type="button" class="q-close">Close</button></div></div></div></div></div></section>
+<section class="story" id="why"><img class="band" src="assets/garden.jpg" width="1800" height="1012" loading="lazy" alt="A shovel standing in dark garden soil beside ripe tomato plants"><div class="w"><div class="two"><h2>Growth is a soil problem before it's a plant problem.</h2><div>
+<p>Two neighbors plant tomatoes the same weekend. Same seeds, same sun. By July one row is heavy with fruit and the other is yellow and thin.</p><p>The second neighbor treats what he can see. More water. Then fertilizer. Then the expensive fertilizer. The leaves stay yellow.</p><p>The first neighbor pushes a shovel into the bed and lifts out a slice of dirt. Six inches down it's packed clay. The roots can't breathe, so nothing poured on top ever reaches them.</p><p class="turn">The plant was never the problem. Neither was the effort.</p></div></div>
+<div class="layers"><div style="--c:#6F8569"><h3>The growth</h3><p>What everyone sees. Sales, customers, momentum, or the lack of it.</p></div><div style="--c:#CDB98F"><h3>Topsoil</h3><p>What customers touch. Your message, your reviews, how they find you and buy.</p></div><div style="--c:#A98A5E"><h3>Subsoil</h3><p>How the business really runs. Pricing, process, time, team, tools.</p></div><div style="--c:#6B4E36"><h3>Bedrock</h3><p>You. Your why, your beliefs, and what you think your work is worth.</p></div></div></div></section>
+<section class="how" id="how"><div class="w"><h2>You already know something isn't working.</h2><p class="lead">Start free. Go as deep as you need to. No long intake forms and no generic advice.</p>
+<div class="offers"><div><p class="price">Free</p><h3>Blind Spot Quiz</h3><p>Twelve questions and one honest result. Find out which of four blind spots is costing you the most, and one thing you can do about it this week.</p><a class="txt" href="#quiz">Take the quiz</a></div>
+<div><p class="price">$500</p><h3>Assessment and 60-minute session</h3><p>A conversation with my AI coach, then I research your business the way a customer would. You get a report in two business days and an hour with me to pick what to do first.</p><a class="txt" href="assessment.html">Start the assessment</a></div>
+<div><p class="price">$500 to $1,500 <span>a month</span></p><h3>Ongoing support</h3><p>Help actually doing what the plan calls for. Weekly or biweekly check-ins, tool setup, and someone to keep it moving.</p><a class="txt" href="mailto:loamstrategy@gmail.com">Get in touch</a></div></div></div></section>
+<section class="about" id="about"><div class="w"><img src="assets/mike-hill.jpg" width="760" height="950" loading="lazy" alt="Mike Hill, founder of Loam Strategy"><div><h2>I had a blind spot too.</h2>
+<p>I've spent 20+ years in marketing, design, and brand strategy, helping people get unstuck. But when it came to being a business consultant, I didn't think I had the experience I needed.</p>
+<p><b>I already had it. I just couldn't see it.</b></p>
+<p>Then I talked with someone I really trust, a man who is open and honest with me. He told me that every time I talk about this work, I get excited. He was right. I love the process, and I love helping people. He helped me see that I really do have the experience.</p>
+<p>It took somebody else to show me. So if there's something in your business you're not seeing, I get it. You're standing too close, and so was I. I'd love to help you find it.</p>
+<blockquote>"I built this process because I kept watching good businesses fail not because the owner didn't work hard, but because nobody ever sat down with them and helped them see what was actually going on."</blockquote><p class="by"><b>Mike Hill</b>, founder of Loam Strategy</p></div></div></section>
+<section class="book" id="book"><div class="w"><img src="assets/home-by-six.jpg" width="720" height="1080" loading="lazy" alt="Front cover of Home by Six by Mike Hill"><div><h2>I wrote a book about this.</h2>
+<p class="t"><b>Home by Six</b><br>A Small Business Fable About Staying Human While AI Does the Busywork</p>
+<p>Every night at ten, Walt Brennan is still at the kitchen table. He runs his dad's heating company and he's good at the work, but the emails never stop.</p>
+<p>It's a warm, funny story about a business owner who gets his evenings back. It's also a hands-on field guide, with worksheets and AI prompts you can use the same day.</p>
+<p class="soon" id="book-soon">Coming soon to Amazon</p></div></div></section>
+<section class="faq" id="questions"><div class="w"><h2>What people usually ask.</h2><div class="qa">
+<div><h3>Is the quiz really free?</h3><p>Yes. Twelve questions, about three minutes, and a real result. No email required, no catch. If you want me to look at your answers personally, you can leave your email at the end. Your call.</p></div>
+<div><h3>What's the difference between the quiz and the full assessment?</h3><p>The quiz identifies your primary blind spot and gives you one action to take. The assessment goes deep: a conversation across several areas, real research on your business, a full report within two business days, and a 60-minute session with me to build your actual plan.</p></div>
+<div><h3>What happens in the 60-minute session?</h3><p>Your report lands in your inbox before the call, so you've had time to read it. We spend the hour walking through what came up, picking one or two things to focus on, and building a specific plan. You leave with something concrete.</p></div>
+<div><h3>Do I need to be tech-savvy for the AI tools focus?</h3><p>Not at all. That's the point. The assessment meets you where you are and recommends tools that fit your actual situation, not a wishlist of software you'll never use.</p></div>
+<div><h3>Isn't this just a list of AI tools?</h3><p>No. A tool on top of the wrong problem just gets you to the wrong place faster. I find what's actually costing you first, then show you which tools fit. Sometimes the fix is a tool. Sometimes it's a conversation you've been putting off.</p></div>
+<div><h3>What does ongoing support look like?</h3><p>Weekly or biweekly sessions where I help you actually do what the plan called for: tool setup, process changes, accountability, and adjusting as you go. Priced based on scope.</p></div>
+<div><h3>How do I know this is worth my time?</h3><p>Start with the free quiz. Three minutes. If the result doesn't feel like it's describing your actual situation, nothing lost. If it does, you'll want to go further.</p></div>
+</div></div></section>
+<section class="end"><div class="w"><div><h2>The hardest part is admitting something needs to change.</h2><p>You've already done that. The quiz takes three minutes.</p></div><a class="btn" href="#quiz">Take the Free Quiz</a></div></section></main>
+<footer><div class="w"><span>Loam Strategy © 2026</span><span class="fl"><a href="quiz.html">Blind Spot Quiz</a><a href="assessment.html">Assessment</a><a href="mailto:loamstrategy@gmail.com">Contact</a></span></div></footer>
 <script src="config.js"></script>
 <script>
-// Temporary promo bar — driven entirely by PROMO in config.js.
+// Launch offer bar. Turned on, off and worded by PROMO in config.js.
 (function(){
-  var promo = (window.LOAM_CONFIG || {}).PROMO;
-  if (!promo || !promo.enabled || !promo.text) return;
-
-  var bar = document.createElement('div');
-  bar.id = 'promo-bar';
-  bar.innerHTML =
-    '<span class="promo-text">' + promo.text + '</span>' +
-    (promo.ctaText ? '<a class="promo-cta" href="assessment.html">' + promo.ctaText + ' →</a>' : '');
-  document.body.insertBefore(bar, document.body.firstChild);
-
-  // Push the fixed nav and page content down by the bar's height so nothing
-  // is hidden underneath it. A ResizeObserver keeps the offset correct through
-  // font load, text wrap, and viewport changes (a one-time measure would be
-  // stale once the web font reflows the text to two lines).
-  var nav = document.getElementById('nav');
-  function fit(){
-    var h = bar.offsetHeight;
-    document.body.style.paddingTop = h + 'px';
-    if (nav) nav.style.top = h + 'px';
-  }
-  fit();
-  window.addEventListener('resize', fit);
-  window.addEventListener('load', fit);
-  if (window.ResizeObserver) new ResizeObserver(fit).observe(bar);
+  var p=(window.LOAM_CONFIG||{}).PROMO;
+  if(!p||!p.enabled||!p.text)return;
+  var bar=document.createElement('div');bar.id='promo-bar';
+  var t=document.createElement('span');t.textContent=p.text;bar.appendChild(t);
+  if(p.ctaText){var a=document.createElement('a');a.href='assessment.html';a.textContent=p.ctaText;bar.appendChild(a);}
+  document.body.insertBefore(bar,document.body.firstChild);
 })();
-</script>
-<style>
-#promo-bar{
-  position:fixed; top:0; left:0; right:0; z-index:101;
-  background:var(--amber); color:var(--ink);
-  display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
-  padding:9px 20px; text-align:center;
-  font-family:'DM Sans',sans-serif; font-size:13px; font-weight:600;
-  box-shadow:0 2px 12px rgba(0,0,0,.2);
-}
-#promo-bar .promo-gift{font-size:15px;line-height:1;}
-#promo-bar .promo-text{max-width:70ch;}
-#promo-bar .promo-cta{
-  color:var(--ink); text-decoration:underline; text-underline-offset:3px;
-  font-weight:700; white-space:nowrap; transition:opacity .2s;
-}
-#promo-bar .promo-cta:hover{opacity:.7;}
-@media(max-width:600px){ #promo-bar{font-size:12px;padding:8px 14px;} }
-</style>
-</body>
-</html>
+// Book button. Shows once BOOK_LINK is set in config.js.
+(function(){
+  var u=((window.LOAM_CONFIG||{}).BOOK_LINK||'').trim(),s=document.getElementById('book-soon');
+  if(!/^https:\/\//.test(u))return;
+  var a=document.createElement('a');a.className='btn';a.href=u;a.target='_blank';a.rel='noopener';a.textContent='Get the book on Amazon';
+  s.replaceWith(a);
+})();
+// Phone menu. Without scripts the links simply stay visible.
+(function(){
+  var b=document.querySelector('.menu'),h=document.querySelector('header');
+  function set(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu';}
+  b.hidden=false;h.classList.add('js');
+  b.addEventListener('click',function(){set(!h.classList.contains('open'));});
+  document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){set(false);b.focus();}});
+})();
+// The quiz, live on this page. It runs quiz.html in a frame, then opens the
+// result in a panel. If it can't load, the answers still link to quiz.html.
+(function(){
+  var box=document.getElementById('quiz'),first=box.querySelector('.q-first'),done=box.querySelector('.q-done'),
+      live=box.querySelector('.q-live'),panel=box.querySelector('.q-panel'),see=document.getElementById('see-result'),
+      closeBtn=box.querySelector('.q-close'),open=false,off=[],f=document.createElement('iframe');
+  f.title='Blind Spot Quiz';
+  f.src='quiz.html?embed=1'+(new URLSearchParams(location.search).get('test')==='true'?'&test=true':'');
+  live.hidden=false;live.style.cssText='height:0;overflow:hidden;visibility:hidden';
+  function show(){
+    if(open)return;open=true;
+    first.hidden=true;done.hidden=false;live.hidden=false;live.classList.add('open');
+    live.setAttribute('role','dialog');live.setAttribute('aria-modal','true');live.setAttribute('aria-label','Your Blind Spot Quiz result');
+    for(var n=live;n!==document.body;n=n.parentElement)[].forEach.call(n.parentElement.children,function(c){if(c!==n&&!c.inert){c.inert=true;off.push(c);}});
+    document.documentElement.style.overflow='hidden';
+    history.pushState({loamResult:1},'');
+    closeBtn.focus();
+  }
+  function hide(){
+    if(!open)return;open=false;
+    live.classList.remove('open');live.hidden=true;
+    ['role','aria-modal','aria-label'].forEach(function(a){live.removeAttribute(a);});
+    off.forEach(function(c){c.inert=false;});off=[];
+    document.documentElement.style.overflow='';
+    setTimeout(function(){see.focus({preventScroll:true});},60);
+  }
+  function close(){if(open)history.back();}   // the phone's back button closes it too
+  window.addEventListener('popstate',hide);
+  window.addEventListener('message',function(e){
+    if(e.origin!==location.origin||e.source!==f.contentWindow||!e.data)return;
+    var t=e.data.loamQuiz;
+    if(t==='ready'){first.hidden=true;done.hidden=true;live.hidden=false;live.style.cssText='';}
+    if(t==='height'&&!open)f.style.height=e.data.height+'px';
+    if(t==='result')show();
+    if(t==='escape')close();
+  });
+  closeBtn.addEventListener('click',close);
+  live.addEventListener('click',function(e){if(e.target===live)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+  see.addEventListener('click',show);
+  box.querySelector('.retake').addEventListener('click',function(){f.contentWindow.location.reload();});
+  panel.appendChild(f);
+})();
+</script></body></html>
