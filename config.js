@@ -28,6 +28,11 @@ window.LOAM_CONFIG = {
   // redirect so paying flows straight into booking.
   CALENDLY_LINK: '',
 
+  // Amazon page for the book, Home by Six. While this is blank the homepage
+  // says "Coming soon to Amazon". Paste the link and it becomes a button.
+  // Example: 'https://www.amazon.com/dp/XXXXXXXXXX'
+  BOOK_LINK: '',
+
   // Where admin notifications go.
   MIKE_EMAIL: 'loamstrategy@gmail.com',
 

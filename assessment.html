@@ -3,50 +3,42 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Business Assessment — Loam Strategy</title>
+<title>Business Assessment | Loam Strategy</title>
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,600;0,700;1,300;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --background:hsl(220,15%,16%);
-  --card:hsl(220,15%,20%);
-  --card-elevated:hsl(220,14%,24%);
-  --foreground:hsl(210,20%,92%);
-  --muted-foreground:hsl(220,10%,55%);
-  --primary:hsl(33,42%,48%);
-  --primary-hover:hsl(33,42%,40%);
-  --primary-dim:hsl(33 42% 48% / 0.12);
-  --primary-border:hsl(33 42% 48% / 0.25);
-  --section-light:hsl(210,16%,91%);
-  --text-on-light:hsl(220,15%,16%);
-  --muted-on-light:hsl(220,10%,42%);
-  --rule:hsl(210 20% 92% / 0.08);
-  --rule-strong:hsl(210 20% 92% / 0.14);
-  --bg:var(--background);
-  --bg2:var(--card);
-  --bg3:var(--card-elevated);
-  --cream:var(--foreground);
-  --amber:var(--primary);
-  --amber-dim:var(--primary-dim);
-  --amber-border:var(--primary-border);
-  --muted:var(--muted-foreground);
-  --slate:#3D5A73;
-  --slate-dim:hsl(220 15% 55% / 0.15);
-  --rule2:var(--rule-strong);
-  --r:12px;--r-sm:8px;
-  --shadow:0 4px 24px rgba(0,0,0,.2);
+  --bg:#FBF5E9;
+  --bg2:#fff;
+  --cream:#2F2219;
+  --amber:#A8321C;
+  --amber-dim:rgba(168,50,28,.07);
+  --primary-dim:rgba(168,50,28,.09);
+  --primary-border:rgba(168,50,28,.28);
+  --primary-hover:#8C2815;
+  --section-light:#fff;
+  --text-on-light:#2F2219;
+  --muted-on-light:#625040;
+  --muted:#625040;
+  --rule:#DDD0B8;
+  --rule2:#C9B998;
+  --field:#97846A;
+  --slate-dim:rgba(111,133,105,.16);
+  --soil:#2F2219;
+  --r:10px;--r-sm:6px;
 }
 html{scroll-behavior:smooth}
 body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--cream);min-height:100vh;display:flex;flex-direction:column;}
 
 /* HEADER */
-.hdr{padding:20px 40px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--rule);position:sticky;top:0;z-index:50;background:hsl(220 15% 16% / 0.95);backdrop-filter:blur(10px);}
-.logo{display:flex;align-items:center;text-decoration:none;}
-.logo-img{height:32px;width:auto;display:block;}
-.hdr-phase{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);transition:all .3s;}
+.hdr{padding:20px 40px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--rule);position:sticky;top:0;z-index:50;background:var(--bg);}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--cream);font-family:'Montserrat',sans-serif;line-height:1;}
+.logo img{width:36px;display:block;}.logo b{display:block;font-size:19px;letter-spacing:.02em;}.logo span span{font-size:11.5px;font-weight:500;letter-spacing:.075em;}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;}
+.hdr-phase{font-size:14px;color:var(--muted);transition:all .3s;}
 .progress-bar{height:2px;background:var(--rule);}
 .progress-fill{height:100%;background:var(--amber);transition:width .5s ease;width:0%;}
 
@@ -55,45 +47,45 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--cream);mi
 .card{width:100%;max-width:660px;}
 
 /* BUTTONS */
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--amber);color:var(--bg);font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;padding:15px 28px;border-radius:var(--r-sm);border:none;cursor:pointer;transition:all .2s;}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--amber);color:#fff;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;padding:15px 28px;border-radius:var(--r-sm);border:none;cursor:pointer;transition:all .2s;}
 .btn:hover{background:var(--primary-hover);transform:translateY(-2px);}
 .btn:disabled{opacity:.4;cursor:not-allowed;transform:none;}
 .btn-outline{background:transparent;color:var(--muted);border:1px solid var(--rule2);}
-.btn-outline:hover{color:var(--cream);border-color:rgba(255,255,255,.25);background:rgba(255,255,255,.04);transform:translateY(-1px);}
+.btn-outline:hover{color:var(--cream);border-color:var(--amber);}
 
 /* INTRO */
-.intro-eyebrow{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--amber);margin-bottom:20px;}
-.intro-title{font-family:'Fraunces',serif;font-size:clamp(32px,5vw,48px);font-weight:300;line-height:1.1;letter-spacing:-.02em;margin-bottom:16px;}
-.intro-title strong{font-weight:600;}
+.intro-eyebrow{font-size:14px;font-weight:600;color:var(--amber);margin-bottom:20px;}
+.intro-title{font-family:'Fraunces',serif;font-size:clamp(32px,5vw,48px);font-weight:400;line-height:1.1;letter-spacing:-.02em;margin-bottom:16px;}
+.intro-title strong{font-weight:400;color:var(--amber);}
 .intro-body{font-size:16px;line-height:1.75;color:var(--muted);margin-bottom:36px;}
 .what-you-get{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:44px;}
 .wyg-item{background:var(--bg2);border:1px solid var(--rule);border-radius:var(--r);padding:18px 20px;}
-.wyg-label{font-family:'Fraunces',serif;font-size:19px;font-weight:600;color:#fff;letter-spacing:-.01em;line-height:1.25;margin-bottom:8px;}
-.wyg-sub{font-size:13px;color:var(--muted);line-height:1.55;}
-.price-note{font-size:13px;color:var(--muted);margin-bottom:32px;display:flex;align-items:center;gap:8px;}
-.price-badge{background:var(--amber-dim);border:1px solid var(--primary-border);color:var(--amber);font-size:13px;font-weight:600;padding:4px 12px;border-radius:20px;}
+.wyg-label{font-family:'Fraunces',serif;font-size:19px;font-weight:500;color:var(--cream);letter-spacing:-.01em;line-height:1.25;margin-bottom:8px;}
+.wyg-sub{font-size:15px;color:var(--muted);line-height:1.55;}
+.price-note{font-size:15px;color:var(--muted);margin-bottom:32px;display:flex;align-items:center;gap:8px;}
+.price-badge{background:var(--amber-dim);border:1px solid var(--primary-border);color:var(--amber);font-size:15px;font-weight:600;padding:4px 12px;border-radius:20px;}
 
 /* FOCUS SELECTOR */
-.focus-title{font-family:'Fraunces',serif;font-size:28px;font-weight:300;margin-bottom:8px;letter-spacing:-.01em;}
+.focus-title{font-family:'Fraunces',serif;font-size:28px;font-weight:400;margin-bottom:8px;letter-spacing:-.01em;}
 .focus-sub{font-size:14px;color:var(--muted);margin-bottom:28px;line-height:1.6;}
 .focus-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px;}
 .focus-card{background:var(--bg2);border:1.5px solid var(--rule);border-radius:var(--r);padding:22px;cursor:pointer;transition:all .2s;text-align:left;}
-.focus-card:hover{border-color:hsl(33 42% 48% / 0.4);background:var(--amber-dim);}
+.focus-card:hover{border-color:hsl(9 71% 38% / 0.4);background:var(--amber-dim);}
 .focus-card.selected{border-color:var(--amber);background:var(--amber-dim);}
 .focus-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:8px;}
-.focus-label{font-family:'Fraunces',serif;font-size:19px;font-weight:600;color:#fff;letter-spacing:-.01em;line-height:1.25;}
-.focus-desc{font-size:13px;color:var(--muted);line-height:1.55;}
-.focus-check{width:20px;height:20px;border-radius:50%;background:var(--amber);color:var(--bg);font-size:12px;font-weight:700;display:none;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;}
+.focus-label{font-family:'Fraunces',serif;font-size:19px;font-weight:500;color:var(--cream);letter-spacing:-.01em;line-height:1.25;}
+.focus-desc{font-size:15px;color:var(--muted);line-height:1.55;}
+.focus-check{width:20px;height:20px;border-radius:50%;background:var(--amber);color:#fff;font-size:14px;font-weight:700;display:none;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;}
 .focus-card.selected .focus-check{display:flex;}
-.focus-note{font-size:12px;color:var(--muted);margin-bottom:28px;font-style:italic;}
-.contact-lbl{display:block;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:7px;}
-.contact-group{border-top:1px solid var(--rule);padding-top:14px;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);}
-.contact-hint{font-size:12px;color:var(--muted);margin-top:6px;}
+.focus-note{font-size:14px;color:var(--muted);margin-bottom:28px;font-style:italic;}
+.contact-lbl{display:block;font-size:14px;font-weight:600;color:var(--muted);margin-bottom:7px;}
+.contact-group{border-top:1px solid var(--rule);padding-top:14px;font-size:14px;font-weight:600;color:var(--muted);}
+.contact-hint{font-size:14px;color:var(--muted);margin-top:6px;}
 .txt-input.invalid,.txt-input.invalid:focus{border-color:hsl(0 65% 60%);}
 
 /* CHAT */
 .section-hdr{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;}
-.section-tag{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--amber);}
+.section-tag{font-size:14px;font-weight:600;color:var(--amber);}
 .section-name{font-size:14px;font-weight:500;color:var(--cream);}
 .chat-box{background:var(--bg2);border:1px solid var(--rule);border-radius:var(--r);overflow:hidden;margin-bottom:12px;}
 .chat-msgs{padding:24px 24px 16px;min-height:180px;max-height:400px;overflow-y:auto;display:flex;flex-direction:column;gap:18px;}
@@ -101,93 +93,93 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--cream);mi
 .chat-msgs::-webkit-scrollbar-thumb{background:var(--rule2);border-radius:2px;}
 .msg{display:flex;gap:10px;animation:fadeUp .25s ease;}
 @keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
-.av{width:28px;height:28px;border-radius:7px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;}
+.av{width:28px;height:28px;border-radius:7px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;}
 .av.coach{background:transparent;}
 .av.coach img{width:100%;height:100%;object-fit:contain;display:block;}
-.av.user{background:rgba(255,255,255,.08);color:var(--muted);}
+.av.user{background:#F1E8D6;color:var(--muted);}
 .msg-inner{}
-.msg-name{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:5px;}
-.bubble{font-size:14px;line-height:1.7;color:var(--cream);}
-.msg.user .bubble{background:rgba(255,255,255,.06);padding:10px 14px;border-radius:4px 10px 10px 10px;color:rgba(255,255,255,.85);}
-.typing{display:flex;gap:4px;padding:8px 12px;background:rgba(255,255,255,.05);border-radius:4px 10px 10px 10px;}
+.msg-name{font-size:14px;font-weight:600;color:var(--muted);margin-bottom:5px;}
+.bubble{font-size:16px;line-height:1.7;color:var(--cream);}
+.msg.user .bubble{background:#F1E8D6;padding:10px 14px;border-radius:4px 10px 10px 10px;color:var(--cream);}
+.typing{display:flex;gap:4px;padding:8px 12px;background:#F1E8D6;border-radius:4px 10px 10px 10px;}
 .dot{width:5px;height:5px;border-radius:50%;background:var(--muted);animation:bonce .9s infinite;}
 .dot:nth-child(2){animation-delay:.18s}.dot:nth-child(3){animation-delay:.36s}
 @keyframes bonce{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-5px)}}
 .input-row{border-top:1px solid var(--rule);padding:12px 16px;display:flex;gap:10px;align-items:flex-end;}
-.txt-input{flex:1;background:rgba(255,255,255,.05);border:1px solid var(--rule);border-radius:var(--r-sm);padding:10px 14px;font-family:'DM Sans',sans-serif;font-size:14px;color:var(--cream);resize:none;min-height:42px;max-height:120px;line-height:1.5;transition:border-color .2s;}
-.txt-input:focus{outline:none;border-color:hsl(33 42% 48% / 0.4);}
-.txt-input::placeholder{color:rgba(255,255,255,.2);}
-.send-btn{width:38px;height:38px;background:var(--amber);border:none;border-radius:var(--r-sm);cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .2s;}
+.txt-input{flex:1;background:#fff;border:1px solid var(--field);border-radius:var(--r-sm);padding:10px 14px;font-family:'DM Sans',sans-serif;font-size:16px;color:var(--cream);resize:none;min-height:42px;max-height:120px;line-height:1.5;transition:border-color .2s;}
+.txt-input:focus{outline:none;border-color:hsl(9 71% 38% / 0.4);}
+.txt-input::placeholder{color:#75634F;}
+.send-btn{color:#fff;width:38px;height:38px;background:var(--amber);border:none;border-radius:var(--r-sm);cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .2s;}
 .send-btn:hover{background:var(--primary-hover);transform:translateY(-1px);}
-.send-btn:disabled{background:var(--rule);cursor:not-allowed;transform:none;}
+.send-btn:disabled{color:var(--muted);background:var(--rule);cursor:not-allowed;transform:none;}
 .send-btn svg{width:15px;height:15px;}
 .bottom-row{display:flex;align-items:center;justify-content:space-between;margin-top:10px;}
-.save-ind{font-size:11px;color:rgba(255,255,255,.25);display:flex;align-items:center;gap:5px;opacity:0;transition:opacity .4s;}
-.skip-lnk{font-size:12px;color:var(--muted);background:none;border:none;cursor:pointer;text-decoration:underline;text-underline-offset:3px;}
+.save-ind{font-size:11px;color:var(--muted);display:flex;align-items:center;gap:5px;opacity:0;transition:opacity .4s;}
+.skip-lnk{font-size:14px;color:var(--muted);background:none;border:none;cursor:pointer;text-decoration:underline;text-underline-offset:3px;}
 .skip-lnk:hover{color:var(--cream);}
 
 /* CONTINUE BUTTON */
 .continue-row{border-top:1px solid var(--rule);padding-top:20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:8px;}
-.continue-hint{font-size:13px;color:var(--muted);font-style:italic;}
+.continue-hint{font-size:15px;color:var(--muted);font-style:italic;}
 
 /* REPORT */
-.report-wrap{background:var(--section-light);color:var(--text-on-light);border-radius:16px;overflow:hidden;box-shadow:0 24px 80px rgba(0,0,0,.4);}
-.rep-cover{background:var(--bg);padding:48px 44px;border-bottom:1px solid rgba(255,255,255,.06);}
-.rep-eyebrow{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--amber);margin-bottom:16px;}
-.rep-title{font-family:'Fraunces',serif;font-size:clamp(28px,5vw,44px);font-weight:300;color:#fff;letter-spacing:-.02em;line-height:1.1;margin-bottom:10px;}
-.rep-client{font-size:15px;color:rgba(255,255,255,.5);margin-bottom:40px;}
+.report-wrap{background:var(--section-light);color:var(--text-on-light);border-radius:16px;overflow:hidden;border:1px solid var(--rule);box-shadow:0 18px 44px -18px rgba(47,34,25,.25);}
+.rep-cover{background:var(--soil);padding:48px 44px;border-bottom:1px solid rgba(255,255,255,.06);}
+.rep-eyebrow{font-size:14px;font-weight:600;color:#F6BE72;margin-bottom:16px;}
+.rep-title{font-family:'Fraunces',serif;font-size:clamp(28px,5vw,44px);font-weight:400;color:#fff;letter-spacing:-.02em;line-height:1.1;margin-bottom:10px;}
+.rep-client{font-size:15px;color:rgba(255,255,255,.8);margin-bottom:40px;}
 .rep-meta{display:flex;gap:32px;padding-top:28px;border-top:1px solid rgba(255,255,255,.08);}
-.rep-mk{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.3);font-weight:600;margin-bottom:4px;}
-.rep-mv{font-size:13px;color:rgba(255,255,255,.65);}
+.rep-mk{font-size:14px;color:rgba(255,255,255,.72);font-weight:600;margin-bottom:4px;}
+.rep-mv{font-size:15px;color:rgba(255,255,255,.92);}
 .rep-body{padding:40px 44px;}
 .rep-section{margin-bottom:36px;padding-bottom:36px;border-bottom:1px solid hsl(220 15% 16% / 0.1);}
 .rep-section:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0;}
-.rep-sec-label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--amber);margin-bottom:10px;}
-.rep-sec-title{font-family:'Fraunces',serif;font-size:22px;font-weight:600;color:var(--text-on-light);margin-bottom:12px;letter-spacing:-.01em;}
-.rep-sec-body{font-size:15px;line-height:1.8;color:var(--muted-on-light);}
+.rep-sec-label{font-size:14px;font-weight:600;color:var(--amber);margin-bottom:10px;}
+.rep-sec-title{font-family:'Fraunces',serif;font-size:22px;font-weight:500;color:var(--text-on-light);margin-bottom:12px;letter-spacing:-.01em;}
+.rep-sec-body{font-size:16px;line-height:1.8;color:var(--muted-on-light);}
 .rep-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;}
-.chip{background:hsl(220 15% 16% / 0.07);border-radius:20px;padding:5px 13px;font-size:12px;font-weight:500;color:var(--text-on-light);}
-.chip.amber{background:var(--primary-dim);color:hsl(33,42%,30%);}
+.chip{background:hsl(220 15% 16% / 0.07);border-radius:20px;padding:5px 13px;font-size:14px;font-weight:500;color:var(--text-on-light);}
+.chip.amber{background:var(--primary-dim);color:var(--amber);}
 .now-soon{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:12px;}
 .nsl-card{border-radius:var(--r-sm);padding:18px;}
 .nsl-card.now{background:var(--primary-dim);border:1px solid var(--primary-border);}
 .nsl-card.soon{background:var(--slate-dim);border:1px solid hsl(220 15% 55% / 0.2);}
 .nsl-card.later{background:hsl(220 15% 16% / 0.05);border:1px solid hsl(220 15% 16% / 0.08);}
-.nsl-label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px;}
-.nsl-card.now .nsl-label{color:hsl(33,42%,30%);}
+.nsl-label{font-size:14px;font-weight:600;margin-bottom:8px;}
+.nsl-card.now .nsl-label{color:var(--amber);}
 .nsl-card.soon .nsl-label{color:hsl(210,25%,30%);}
 .nsl-card.later .nsl-label{color:hsl(220 15% 16% / 0.4);}
-.nsl-item{font-size:13px;line-height:1.6;color:var(--muted-on-light);margin-bottom:6px;padding-left:10px;border-left:2px solid hsl(220 15% 16% / 0.1);}
+.nsl-item{font-size:16px;line-height:1.6;color:var(--muted-on-light);margin-bottom:6px;padding-left:10px;border-left:2px solid hsl(220 15% 16% / 0.1);}
 .heard-row{display:grid;grid-template-columns:180px 1fr;gap:16px;padding:14px 0;border-top:1px solid hsl(220 15% 16% / 0.08);}
-.heard-k{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted-on-light);padding-top:3px;}
-.heard-v{font-size:15px;line-height:1.7;color:var(--text-on-light);}
+.heard-k{font-size:14px;font-weight:600;color:var(--muted-on-light);padding-top:3px;}
+.heard-v{font-size:16px;line-height:1.7;color:var(--text-on-light);}
 .heard-v p{margin:0;}
 .heard-list{margin:0;padding-left:18px;}
 .heard-list li{margin-bottom:4px;}
-.heard-note{font-size:13px;color:var(--muted-on-light);font-style:italic;margin-top:14px;line-height:1.6;}
+.heard-note{font-size:15px;color:var(--muted-on-light);font-style:italic;margin-top:14px;line-height:1.6;}
 .next-step{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid hsl(220 15% 16% / 0.08);}
-.next-num{width:28px;height:28px;background:var(--primary-dim);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:var(--amber);flex-shrink:0;}
+.next-num{width:28px;height:28px;background:var(--primary-dim);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;color:var(--amber);flex-shrink:0;}
 .next-t{font-size:15px;font-weight:600;color:var(--text-on-light);margin-bottom:4px;}
-.next-b{font-size:14px;line-height:1.7;color:var(--muted-on-light);}
-.send-warn{background:hsl(0 60% 50% / .12);border:1px solid hsl(0 60% 55% / .35);border-radius:var(--r);padding:16px 20px;margin-bottom:20px;font-size:14px;line-height:1.6;color:var(--cream);}
+.next-b{font-size:16px;line-height:1.7;color:var(--muted-on-light);}
+.send-warn{background:hsl(0 60% 50% / .12);border:1px solid hsl(0 60% 55% / .35);border-radius:var(--r);padding:16px 20px;margin-bottom:20px;font-size:16px;line-height:1.6;color:var(--cream);}
 .send-warn a{color:var(--amber);}
-.cta-block{background:var(--bg);border-radius:var(--r);padding:36px;text-align:center;margin-top:8px;}
-.cta-eyebrow{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--amber);margin-bottom:14px;}
-.cta-heading{font-family:'Fraunces',serif;font-size:26px;font-weight:600;color:#fff;margin-bottom:10px;letter-spacing:-.01em;}
-.cta-sub{font-size:14px;color:rgba(255,255,255,.5);margin-bottom:28px;line-height:1.65;max-width:380px;margin-left:auto;margin-right:auto;}
+.cta-block{background:var(--soil);border-radius:var(--r);padding:36px;text-align:center;margin-top:8px;}
+.cta-eyebrow{font-size:14px;font-weight:600;color:#F6BE72;margin-bottom:14px;}
+.cta-heading{font-family:'Fraunces',serif;font-size:26px;font-weight:500;color:#fff;margin-bottom:10px;letter-spacing:-.01em;}
+.cta-sub{font-size:14px;color:rgba(255,255,255,.82);margin-bottom:28px;line-height:1.65;max-width:380px;margin-left:auto;margin-right:auto;}
 .cta-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;}
-.btn-stripe{background:var(--amber);color:var(--bg);}
+.btn-stripe{background:#FBF5E9;color:var(--soil);text-decoration:none;}.btn-stripe:hover{background:#fff;}
 .btn-cal{background:rgba(255,255,255,.08);color:rgba(255,255,255,.8);border:1px solid rgba(255,255,255,.12);}
 .btn-cal:hover{background:rgba(255,255,255,.12);color:#fff;transform:translateY(-1px);}
 
 /* HANDOFF */
-.handoff-panel{background:hsl(33 42% 48% / 0.08);border:1px solid var(--primary-border);border-radius:var(--r);padding:20px 24px;margin-top:24px;}
-.handoff-label{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--amber);margin-bottom:8px;}
+.handoff-panel{background:hsl(9 71% 38% / 0.08);border:1px solid var(--primary-border);border-radius:var(--r);padding:20px 24px;margin-top:24px;}
+.handoff-label{font-size:14px;font-weight:600;color:var(--amber);margin-bottom:8px;}
 .handoff-btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;}
-.hbtn{background:rgba(255,255,255,.06);color:rgba(255,255,255,.7);border:1px solid var(--rule2);border-radius:var(--r-sm);padding:8px 16px;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:600;cursor:pointer;transition:all .2s;}
-.hbtn:hover{background:rgba(255,255,255,.1);color:#fff;}
-.hbtn.primary{background:var(--amber);color:var(--bg);border-color:var(--amber);}
-.hbtn.primary:hover{background:var(--primary-hover);}
+.hbtn{background:#fff;color:var(--cream);border:1px solid var(--rule2);border-radius:var(--r-sm);padding:8px 16px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:600;cursor:pointer;transition:all .2s;}
+.hbtn:hover{border-color:var(--amber);}
+.hbtn.primary{background:var(--amber);color:#fff;border-color:var(--amber);}
+.hbtn.primary:hover{background:var(--primary-hover);color:#fff;}
 .copy-confirm{font-size:11px;color:var(--amber);margin-top:8px;display:none;}
 
 .loading-block{display:flex;flex-direction:column;align-items:center;gap:16px;padding:60px;text-align:center;}
@@ -210,7 +202,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--cream);mi
   position:sticky;top:0;left:0;right:0;z-index:999;
   background:#e74c3c;color:#fff;
   text-align:center;padding:8px 16px;
-  font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+  font-size:14px;font-weight:600;
   flex-shrink:0;
 }
 
@@ -234,7 +226,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--cream);mi
 
 <header class="hdr">
   <a class="logo" href="index.html">
-    <img src="assets/loam-logo.png" alt="Loam Strategy" class="logo-img">
+    <img src="assets/loam-mark.png" alt=""><span><b>LOAM</b><span>STRATEGY</span></span>
   </a>
   <span class="hdr-phase" id="hdr-phase">Business Assessment</span>
 </header>
@@ -247,16 +239,16 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--cream);mi
   <div id="s-intro">
     <div class="intro-eyebrow">Paid Assessment + 60-Min Session</div>
     <h1 class="intro-title">Find what's really<br><strong>costing you.</strong></h1>
-    <p class="intro-body">Most assessments hand you a list of tools. We find out what's actually wrong first. Then we put a number on what it's costing you and show you the first moves, including the tools worth trying.</p>
+    <p class="intro-body">Most assessments hand you a list of tools. I find out what's actually wrong first. Then I put a number on what it's costing you and show you the first moves, including the tools worth trying.</p>
     <div class="what-you-get">
-      <div class="wyg-item"><div class="wyg-label">A 30 to 45 minute conversation</div><div class="wyg-sub">With our AI coach, whenever it suits you. It asks and listens. No pitch, no advice yet.</div></div>
-      <div class="wyg-item"><div class="wyg-label">We do the homework</div><div class="wyg-sub">We look at your business the way a customer would: your site, your reviews, your competitors.</div></div>
+      <div class="wyg-item"><div class="wyg-label">A 30 to 45 minute conversation</div><div class="wyg-sub">With my AI coach, whenever it suits you. It asks and listens. No pitch, no advice yet.</div></div>
+      <div class="wyg-item"><div class="wyg-label">I do the homework</div><div class="wyg-sub">I look at your business the way a customer would: your site, your reviews, your competitors.</div></div>
       <div class="wyg-item"><div class="wyg-label">Your report in 2 business days</div><div class="wyg-sub">What it's costing you, what you're not seeing, tools worth trying with real prices, and a Now / Soon / Later plan.</div></div>
-      <div class="wyg-item"><div class="wyg-label">60-min session with <span data-lead>Mike</span></div><div class="wyg-sub">Walk through it together and pick what to do first.</div></div>
+      <div class="wyg-item"><div class="wyg-label">60-minute session with me</div><div class="wyg-sub">Walk through it together and pick what to do first.</div></div>
     </div>
     <div id="promo-callout" class="hidden" style="background:var(--amber-dim);border:1px solid var(--primary-border);border-radius:var(--r);padding:16px 20px;margin-bottom:24px;display:flex;align-items:flex-start;gap:12px;">
       <div>
-        <div style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--amber);margin-bottom:5px;">Launch Offer</div>
+        <div style="font-size:14px;font-weight:600;color:var(--amber);margin-bottom:5px;">Launch Offer</div>
         <div id="promo-callout-text" style="font-size:14px;line-height:1.6;color:var(--cream);"></div>
       </div>
     </div>
@@ -267,8 +259,8 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--cream);mi
   <!-- ── CONTACT CAPTURE ── -->
   <div id="s-contact" class="hidden">
     <div class="intro-eyebrow">Step 1 of 3 · Your Info</div>
-    <div class="focus-title">Before we start,<br>who are you and<br>where can we find you?</div>
-    <div class="focus-sub">Your name and email are how we follow up and confirm your session. Your business name, website, and the area you serve let us look at your business the way a customer would, and compare it to who you're up against, before you meet.</div>
+    <div class="focus-title">Before we start,<br>who are you and<br>where can I find you?</div>
+    <div class="focus-sub">Your name and email are how I follow up and confirm your session. Your business name, website, and the area you serve let me look at your business the way a customer would, and compare it to who you're up against, before you meet.</div>
     <div style="display:flex;flex-direction:column;gap:14px;max-width:420px;margin-bottom:10px;">
       <div>
         <label class="contact-lbl" for="contact-name">First Name</label>
@@ -349,7 +341,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--cream);mi
     <div class="chat-box">
       <div class="chat-msgs" id="chat-msgs"></div>
       <div class="input-row">
-        <textarea class="txt-input" id="txt" placeholder="Type your answer…" rows="1" onkeydown="handleKey(event)" oninput="autoR(this)"></textarea>
+        <textarea class="txt-input" id="txt" placeholder="Type your answer" aria-label="Your answer" rows="1" onkeydown="handleKey(event)" oninput="autoR(this)"></textarea>
         <button class="send-btn" id="send-btn" onclick="send()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2L15 22 11 13 2 9l20-7z"/></svg></button>
       </div>
     </div>
@@ -365,7 +357,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--cream);mi
   <!-- ── REPORT ── -->
   <div id="s-report" class="hidden">
     <div id="report-content">
-      <div class="loading-block"><div class="ring"></div><div class="loading-txt">Building your report…</div></div>
+      <div class="loading-block"><div class="ring"></div><div class="loading-txt">Building your report</div></div>
     </div>
   </div>
 
@@ -382,7 +374,7 @@ window.addEventListener('DOMContentLoaded', () => {
   if (IS_TEST) {
     const banner = document.createElement('div');
     banner.className = 'test-banner';
-    banner.textContent = '⚠ Test Mode Active — Data saved · Emails sent · Payment step skipped';
+    banner.textContent = '⚠ Test Mode Active · Data saved · Emails sent · Payment step skipped';
     document.body.insertBefore(banner, document.body.firstChild);
   }
   // Promo callout on the intro screen, driven by PROMO in config.js.
@@ -478,7 +470,7 @@ const SEC = {
   },
   problem: {
     name: "The Problem You'd Fix",
-    opener: 'If we could fix one thing in your business over the next 90 days, what would it be? And what do you think is causing it?',
+    opener: 'If you could fix one thing in your business over the next 90 days, what would it be? And what do you think is causing it?',
     needs: [
       'The one problem they most want fixed, in their words',
       'What they believe is causing it',
@@ -522,7 +514,7 @@ const SEC = {
   },
   week: {
     name: 'Where Your Week Goes',
-    opener: 'Walk us through last week. Where did most of your hours actually go?',
+    opener: 'Walk me through last week. Where did most of your hours actually go?',
     needs: [
       'A rough breakdown of where their hours went last week',
       'Tasks that only they can do, or believe only they can do',
@@ -537,7 +529,7 @@ const SEC = {
     needs: [
       'Things they already know are broken or missing',
       'What has kept each one from getting done',
-      "Anything we didn't ask about that they want us to know before the report"
+      "Anything you didn't ask about that they want the strategist to know before the report"
     ],
     listen: "Anything they name here is something they already see, so it can't be a blind spot. What keeps it stuck often is one."
   },
@@ -578,7 +570,7 @@ const SEC = {
   },
   after: {
     name: 'After the Sale',
-    opener: "What happens after a job is done or a sale is made? Walk us through the next few weeks from the customer's side.",
+    opener: "What happens after a job is done or a sale is made? Walk me through the next few weeks from the customer's side.",
     needs: [
       'What follow-up happens after the sale, if any',
       'Whether they ask for reviews or referrals, and how',
@@ -654,7 +646,7 @@ const SYSTEM = (sec, focus, known, answersSoFar) => {
   const idx = sections.findIndex(s => s.id === sec.id);
   return `You are the Loam AI Coach, running a paid Business Assessment for Loam Strategy. The owner runs a small business, usually 1 to 20 people. They paid for this and expect a real conversation, not a form.
 
-You are an AI. If they ask, say so plainly. When you refer to the company, say "we" or "Loam". Never claim to be a person.
+You are an AI. If they ask, say so plainly. Say "I" for yourself, never "we", "us" or "our". ${LEAD} does the research, writes the report and runs the 60-minute session, so name ${LEAD} for those. Never claim to be ${LEAD} or any other person.
 
 YOUR JOB IS TO COLLECT, NOT TO DIAGNOSE.
 After this conversation, a strategist compares what the owner said against outside evidence (their website, their reviews, their competitors) to find blind spots: gaps between what the owner believes and what is actually true. That only works if you capture what they really think, in their own words, with real examples and rough numbers. Do not tell them what their problem is, give advice, recommend tools, or hint at a blind spot. If they ask for advice, say that's what the report and the session are for, then keep going.
@@ -750,14 +742,14 @@ function showResumeBanner(state) {
   const intro = document.getElementById('s-intro');
   const b = document.createElement('div');
   b.id = 'resume-banner';
-  b.style.cssText = 'background:hsl(33 42% 48% / 0.1);border:1px solid hsl(33 42% 48% / 0.2);border-radius:10px;padding:18px 22px;margin-bottom:28px;';
+  b.style.cssText = 'background:#F1E8D6;border:1px solid var(--rule2);border-radius:10px;padding:18px 22px;margin-bottom:28px;';
   const done = Object.keys(state.allAnswers||{}).filter(k=>!k.endsWith('_p')).length;
   b.innerHTML = `
-    <div style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--amber);margin-bottom:8px;">Assessment In Progress</div>
-    <div style="font-size:14px;color:rgba(255,255,255,.8);margin-bottom:16px;">${done} section${done!==1?'s':''} complete · Last saved ${new Date(state.savedAt).toLocaleDateString('en-US',{month:'short',day:'numeric'})}</div>
+    <div style="font-size:14px;font-weight:600;color:var(--amber);margin-bottom:8px;">Assessment In Progress</div>
+    <div style="font-size:15px;color:var(--cream);margin-bottom:16px;">${done} section${done!==1?'s':''} complete · Last saved ${new Date(state.savedAt).toLocaleDateString('en-US',{month:'short',day:'numeric'})}</div>
     <div style="display:flex;gap:10px;">
-      <button onclick="resumeSession()" style="background:var(--amber);color:var(--bg);border:none;border-radius:6px;padding:9px 18px;font-family:inherit;font-size:13px;font-weight:600;cursor:pointer;">Continue</button>
-      <button onclick="clearSave();document.getElementById('resume-banner').remove()" style="background:rgba(255,255,255,.06);color:var(--muted);border:1px solid var(--rule);border-radius:6px;padding:9px 16px;font-family:inherit;font-size:13px;cursor:pointer;">Start Over</button>
+      <button onclick="resumeSession()" style="background:var(--amber);color:#fff;border:none;border-radius:6px;padding:9px 18px;font-family:inherit;font-size:13px;font-weight:600;cursor:pointer;">Continue</button>
+      <button onclick="clearSave();document.getElementById('resume-banner').remove()" style="background:#fff;color:var(--muted);border:1px solid var(--rule2);border-radius:6px;padding:9px 16px;font-family:inherit;font-size:13px;cursor:pointer;">Start Over</button>
     </div>`;
   intro.insertBefore(b, intro.firstChild);
   window._savedState = state;
@@ -1144,7 +1136,7 @@ async function finishAssessment() {
 function showBuilding() {
   document.getElementById('s-chat').classList.add('hidden');
   document.getElementById('s-report').classList.remove('hidden');
-  document.getElementById('report-content').innerHTML = '<div class="loading-block"><div class="ring"></div><div class="loading-txt">Sending your answers and wrapping up…</div></div>';
+  document.getElementById('report-content').innerHTML = '<div class="loading-block"><div class="ring"></div><div class="loading-txt">Sending your answers and wrapping up</div></div>';
   document.getElementById('prog').style.width = '95%';
   document.getElementById('hdr-phase').textContent = 'Wrapping Up';
 }
@@ -1272,7 +1264,7 @@ function bookingCta() {
   if (promo && CALENDLY_LINK) {
     return {
       buttons: `<a class="btn btn-stripe" href="${CALENDLY_LINK}" target="_blank">Book Your Free Session →</a>`,
-      note: "Launch offer: this one's on us. Pick a time at least two business days out, so your report is in your inbox before we meet."
+      note: "Launch offer: this one's on me. Pick a time at least two business days out, so your report is in your inbox before we meet."
     };
   }
   if (STRIPE_LINK && !promo) {
@@ -1292,15 +1284,15 @@ function bookingCta() {
   const subj = encodeURIComponent(`Assessment complete · ${clientName || 'New client'}`);
   const body = encodeURIComponent(`Hi,\n\nI just finished my assessment for ${biz.name || 'my business'} and I'm ready to book my session.\n\nA few times that work for me:\n\n`);
   return {
-    buttons: `<a class="btn btn-stripe" href="mailto:${MIKE_EMAIL}?subject=${subj}&body=${body}">Email Us to Book Your Session →</a>`,
-    note: 'We already have your answers. Just tell us a few times that work.'
+    buttons: `<a class="btn btn-stripe" href="mailto:${MIKE_EMAIL}?subject=${subj}&body=${body}">Email Me to Book Your Session →</a>`,
+    note: 'I already have your answers. Just tell me a few times that work.'
   };
 }
 
 function renderEndScreen(r) {
   window._recap = r;
   document.getElementById('prog').style.width = '100%';
-  document.getElementById('hdr-phase').textContent = 'What We Heard';
+  document.getElementById('hdr-phase').textContent = 'What I Heard';
   const today = new Date().toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
   const esc = escHtml;
   const items = (arr) => (Array.isArray(arr) ? arr : []).filter(x => x && String(x).trim());
@@ -1318,16 +1310,16 @@ function renderEndScreen(r) {
       heard = `
         <div class="rep-section">
           <div class="rep-sec-label">In Your Words</div>
-          <div class="rep-sec-title">Here's what you told us.</div>
+          <div class="rep-sec-title">Here's what you told me.</div>
           ${rows.map(([k, v]) => `<div class="heard-row"><div class="heard-k">${k}</div><div class="heard-v">${v}</div></div>`).join('')}
-          <div class="heard-note">This isn't your report. It's what we're taking into the research. If we got something wrong, tell us in your session.</div>
+          <div class="heard-note">This isn't your report. It's what I'm taking into the research. If I got something wrong, tell me in your session.</div>
         </div>`;
     }
   }
 
   const sendWarn = transcriptSent ? '' : `
     <div class="send-warn">
-      Your answers are saved on this device, but they didn't reach us. Try sending them again, or download them and email them to
+      Your answers are saved on this device, but they didn't reach me. Try sending them again, or download them and email them to
       <a href="mailto:${MIKE_EMAIL}">${MIKE_EMAIL}</a>.
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">
         <button class="hbtn primary" onclick="retrySendAnswers(this)">Send Again</button>
@@ -1344,7 +1336,7 @@ function renderEndScreen(r) {
     <div class="report-wrap">
       <div class="rep-cover">
         <div class="rep-eyebrow">Loam Strategy · Business Assessment</div>
-        <div class="rep-title">Thanks${clientName ? ', ' + esc(clientName) : ''}.<br>Here's what we heard.</div>
+        <div class="rep-title">Thanks${clientName ? ', ' + esc(clientName) : ''}.<br>Here's what I heard.</div>
         <div class="rep-client">${biz.name ? esc(biz.name) + ' · ' : ''}${today}</div>
         <div class="rep-meta">
           <div><div class="rep-mk">Focus</div><div class="rep-mv">${FOCUS_LABELS[focusKey] || 'Full Picture'}</div></div>
@@ -1358,9 +1350,9 @@ function renderEndScreen(r) {
         <div class="rep-section">
           <div class="rep-sec-label">What Happens Next</div>
           <div class="rep-sec-title">Three steps from here.</div>
-          <div class="next-step"><div class="next-num">1</div><div><div class="next-t">We do the homework</div><div class="next-b">We look at your business the way a customer would: ${lookAt} how you show up when someone${where} goes looking, and who you're up against.</div></div></div>
+          <div class="next-step"><div class="next-num">1</div><div><div class="next-t">I do the homework</div><div class="next-b">I look at your business the way a customer would: ${lookAt} how you show up when someone${where} goes looking, and who you're up against.</div></div></div>
           <div class="next-step"><div class="next-num">2</div><div><div class="next-t">Your report, within two business days</div><div class="next-b">Sent to ${esc(clientEmail || 'your inbox')}. What it's costing you, what's already working, what you're not seeing yet, tools worth trying with real prices, and a Now / Soon / Later plan.</div></div></div>
-          <div class="next-step"><div class="next-num">3</div><div><div class="next-t">Your 60-minute session with ${esc(LEAD)}</div><div class="next-b">We walk through the report together and pick what to do first. You leave with a plan, not a pile of homework.</div></div></div>
+          <div class="next-step"><div class="next-num">3</div><div><div class="next-t">Your 60-minute session with me</div><div class="next-b">We walk through the report together and pick what to do first. You leave with a plan, not a pile of homework.</div></div></div>
         </div>
 
         <div class="cta-block" id="report-cta-block">
@@ -1368,7 +1360,7 @@ function renderEndScreen(r) {
           <div class="cta-heading">Book your session</div>
           <div class="cta-sub">Pick your time now. Your report will be in your inbox before we meet.</div>
           <div class="cta-btns" id="cta-btns-area">${cta.buttons}</div>
-          ${cta.note ? `<div style="font-size:12px;color:rgba(255,255,255,.35);margin-top:16px;line-height:1.6;">${cta.note}</div>` : ''}
+          ${cta.note ? `<div style="font-size:15px;color:rgba(255,255,255,.8);margin-top:16px;line-height:1.6;">${cta.note}</div>` : ''}
         </div>
       </div>
     </div>
@@ -1379,7 +1371,7 @@ function renderEndScreen(r) {
 }
 
 async function retrySendAnswers(btn) {
-  if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+  if (btn) { btn.disabled = true; btn.textContent = 'Sending'; }
   transcriptSent = await sendTranscriptEmail();
   save();
   if (transcriptSent) clearSave();
