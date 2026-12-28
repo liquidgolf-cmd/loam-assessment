@@ -26,7 +26,7 @@ window.LOAM_CONFIG = {
   // Example: 'https://calendly.com/mike-loamstrategy/homerun-session'
   // Also set this URL as the Stripe Payment Link's after-payment
   // redirect so paying flows straight into booking.
-  CALENDLY_LINK: '',
+  CALENDLY_LINK: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ3sa-LCDmgRG7i7A9PM8T9MHZVD1hLNSwpPQilB3_FVN9zmhQ85-phLbHMkew7__aeXNHZmQeZe',
 
   // Amazon page for the book, Home by Six. While this is blank the homepage
   // says "Coming soon to Amazon". Paste the link and it becomes a button.
