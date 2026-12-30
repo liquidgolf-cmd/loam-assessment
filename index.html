@@ -46,7 +46,9 @@ h3{font-size:24px;line-height:1.25;font-weight:500;letter-spacing:-.008em}
 .offers>div{padding:34px 32px 36px;display:flex;flex-direction:column}.offers>div+div{border-left:1px solid var(--line)}.offers>div:first-child{padding-left:0}.offers>div:last-child{padding-right:0}
 .offers .price{color:var(--soil);margin-top:0;font-family:var(--serif);font-size:30px;line-height:1.2;margin-bottom:20px}.price span{font:400 16px 'Crimson Pro',Georgia,serif;color:var(--soft)}
 .offers p{color:var(--soft);font-size:17px;margin:10px 0 24px}.offers a{margin-top:auto;align-self:flex-start}
-.book{background:var(--sand);padding:88px 0}.book .w{display:grid;grid-template-columns:300px 1fr;gap:72px;align-items:center;max-width:980px}.book img{width:100%;height:auto;display:block;border-radius:4px;box-shadow:0 2px 4px #2f221926,0 26px 50px -20px #2f221980}.book p{color:var(--soft);margin-top:18px;max-width:36em}.book .t b{font-family:var(--serif);font-weight:500;font-size:24px;color:var(--soil)}.book .soon{color:var(--tomato-d);font-weight:600}.book .btn{margin-top:26px}.faq{padding:96px 0}.qa{display:grid;grid-template-columns:1fr 1fr;gap:44px 72px;margin-top:48px}.qa h3{font-size:21px}.qa p{color:var(--soft);font-size:17px;margin-top:8px}
+.book{background:var(--sand);padding:88px 0}.books{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:48px}.bk{display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:start}.bk img{width:100%;height:auto;display:block;border-radius:4px;box-shadow:0 2px 4px #2f221926,0 26px 50px -20px #2f221980}.bk p{color:var(--soft);margin-top:14px;font-size:17px}.bk .t{margin-top:0}.bk .t b{font-family:var(--serif);font-weight:500;font-size:26px;color:var(--soil)}.bk .soon{color:var(--tomato-d);font-weight:600}.bk .btn{margin-top:20px}
+.app,.promise{display:flex;align-items:center;justify-content:space-between;gap:48px}.app .btn,.promise .btn{flex-shrink:0}.app p,.promise p{color:var(--soft);font-size:17px;margin-top:8px;max-width:38em}.app{margin-top:48px;background:var(--sand);border-radius:10px;padding:32px 36px}.promise{margin-top:64px;padding-top:40px;border-top:1px solid var(--line-d)}
+@media(max-width:1060px){.bk{grid-template-columns:1fr}.bk img{width:200px}}.faq{padding:96px 0}.qa{display:grid;grid-template-columns:1fr 1fr;gap:44px 72px;margin-top:48px}.qa h3{font-size:21px}.qa p{color:var(--soft);font-size:17px;margin-top:8px}
 .menu{display:none}
 #promo-bar{background:#F0DDB6;color:var(--soil);font-size:16px;line-height:1.45;font-weight:500;text-align:center;padding:10px 20px}#promo-bar a{font-weight:600;margin-left:10px;white-space:nowrap;text-underline-offset:3px}
 .about{border-top:1px solid var(--line);padding:92px 0}
@@ -72,12 +74,12 @@ footer{background:var(--soil);color:#D8C9B4;font-size:15px}.fl{display:flex;gap:
 .js .menu{display:block;font:600 16px 'Crimson Pro',Georgia,serif;color:var(--soil);background:none;border:1px solid var(--line-d);border-radius:6px;padding:10px 18px;min-height:44px;cursor:pointer}
 .js nav{display:none}.js.open nav{display:flex;flex-direction:column;align-items:stretch;gap:0;width:100%;padding-bottom:6px}.js.open nav a:not(.btn){padding:13px 0;border-top:1px solid var(--line);font-size:18px}.js.open nav .btn{margin-top:10px;text-align:center;font-size:17px;padding:14px}
 .qa{grid-template-columns:1fr;gap:32px}}
-@media(max-width:600px){.faq{padding:64px 0}#promo-bar{font-size:14px;padding:8px 16px}.w{padding:0 20px}.hero>img{height:220px;object-position:45% 50%}.hero:after{background:linear-gradient(180deg,#1b120d00 90px,#1b120d 218px)}.hero .w{min-height:0;padding-top:176px;padding-bottom:44px}.hero .for{margin-bottom:12px}.hero .sub{font-size:17px;margin:18px 0 24px}.start .w{padding-top:60px;padding-bottom:60px}.sub{font-size:18px}.q{padding:24px 20px}.story{padding-bottom:68px}.band{margin-bottom:52px;object-position:72% 50%}.how{padding:68px 0}.two{gap:28px}.layers{grid-template-columns:1fr;gap:24px;margin-top:48px}.book{padding:64px 0}.book .w{grid-template-columns:1fr;gap:36px}.book img{width:220px}.about{padding:64px 0}.about .w{grid-template-columns:1fr;gap:28px}.about img{width:112px;height:132px}.end{padding:68px 0}.end .w{flex-direction:column;align-items:flex-start;gap:30px}}
+@media(max-width:600px){.faq{padding:64px 0}#promo-bar{font-size:14px;padding:8px 16px}.w{padding:0 20px}.hero>img{height:220px;object-position:45% 50%}.hero:after{background:linear-gradient(180deg,#1b120d00 90px,#1b120d 218px)}.hero .w{min-height:0;padding-top:176px;padding-bottom:44px}.hero .for{margin-bottom:12px}.hero .sub{font-size:17px;margin:18px 0 24px}.start .w{padding-top:60px;padding-bottom:60px}.sub{font-size:18px}.q{padding:24px 20px}.story{padding-bottom:68px}.band{margin-bottom:52px;object-position:72% 50%}.how{padding:68px 0}.two{gap:28px}.layers{grid-template-columns:1fr;gap:24px;margin-top:48px}.book{padding:64px 0}.books{grid-template-columns:1fr;gap:52px;margin-top:36px}.app,.promise{flex-direction:column;align-items:flex-start;gap:22px}.app{padding:26px 22px}.promise{margin-top:52px;padding-top:36px}.about{padding:64px 0}.about .w{grid-template-columns:1fr;gap:28px}.about img{width:112px;height:132px}.end{padding:68px 0}.end .w{flex-direction:column;align-items:flex-start;gap:30px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 body{font-size-adjust:.47}
 .brand img{width:auto;height:52px;display:block}
 </style></head><body>
-<header><div class="w"><a class="brand" href="#top"><img src="assets/loam-logo-full.png" alt="Loam Strategy" width="600" height="223"></a><button class="menu" type="button" aria-expanded="false" aria-controls="nav" hidden>Menu</button><nav id="nav"><a href="#why">Why Loam</a><a href="#how">How it works</a><a href="#about">About</a><a href="#book">Book</a><a class="btn" href="#quiz">Take the free quiz</a></nav></div></header>
+<header><div class="w"><a class="brand" href="#top"><img src="assets/loam-logo-full.png" alt="Loam Strategy" width="600" height="223"></a><button class="menu" type="button" aria-expanded="false" aria-controls="nav" hidden>Menu</button><nav id="nav"><a href="#why">Why Loam</a><a href="#how">How it works</a><a href="#about">About</a><a href="#book">Books</a><a class="btn" href="#quiz">Take the free quiz</a></nav></div></header>
 <main id="top">
 <section class="hero"><img src="https://images.unsplash.com/photo-1791318554903-cc1ef4931528?auto=format&q=75&w=2200" srcset="https://images.unsplash.com/photo-1791318554903-cc1ef4931528?auto=format&q=75&w=900 900w, https://images.unsplash.com/photo-1791318554903-cc1ef4931528?auto=format&q=75&w=1400 1400w, https://images.unsplash.com/photo-1791318554903-cc1ef4931528?auto=format&q=75&w=2200 2200w" sizes="100vw" width="2200" height="1467" fetchpriority="high" alt="Family gathered around a wooden dining table with mugs and pastries"><div class="w"><div class="copy"><h1>Get your evenings back. <em>Keep the personal touch.</em></h1>
 <p class="sub">You started your small business to do work you love. Then the busywork showed up and made itself at home. I get it. Let's figure out what's really going on, what AI can handle for you, and what should always stay human.</p>
@@ -92,18 +94,26 @@ body{font-size-adjust:.47}
 <section class="how" id="how"><div class="w"><h2>You already know something isn't working.</h2><p class="lead">Start free. Go as deep as you need to. No long intake forms and no generic advice.</p>
 <div class="offers"><div><p class="price">Free</p><h3>Blind Spot Quiz</h3><p>Twelve questions and one honest result. Find out which of four blind spots is costing you the most, and one thing you can do about it this week.</p><a class="txt" href="#quiz">Take the quiz</a></div>
 <div><p class="price">$500</p><h3>Assessment and 60-minute session</h3><p>A conversation with my AI coach, then I research your business the way a customer would. You get a report in two business days and an hour with me to pick what to do first.</p><a class="txt" href="assessment.html">Start the assessment</a></div>
-<div><p class="price">$500 to $1,500 <span>a month</span></p><h3>Ongoing support</h3><p>Help actually doing what the plan calls for. Weekly or biweekly check-ins, tool setup, and someone to keep it moving.</p><a class="txt" href="mailto:loamstrategy@gmail.com">Get in touch</a></div></div></div></section>
+<div><p class="price">$500 to $1,500 <span>a month</span></p><h3>Ongoing support</h3><p>Help actually doing what the plan calls for. Weekly or biweekly check-ins, tool setup, and someone to keep it moving.</p><a class="txt" href="mailto:loamstrategy@gmail.com">Get in touch</a></div></div>
+<div class="app" id="app"><div><h3>Rather work through it on your own?</h3><p>The HomeRun App asks you the same five questions I'd ask if we were sitting down together, starting with why you're really doing this. You finish with a report and a plan. It's brand new, and it's free while I'm testing it.</p></div><a class="btn" href="https://homerun.loamstrategy.com" target="_blank" rel="noopener">Try the HomeRun App</a></div></div></section>
 <section class="about" id="about"><div class="w"><img src="assets/mike-hill.jpg" width="760" height="950" loading="lazy" alt="Mike Hill, founder of Loam Strategy"><div><h2>I had a blind spot too.</h2>
 <p>For 20+ years I've worked in marketing, design, brand strategy, and project management. Different titles, same job. A project or a person was stuck, and I'd sit down with the whole group or just one of them and ask questions until we found out why. But when it came to being a business consultant? I didn't think I had the experience I needed.</p>
 <p><b>I already had it. I just couldn't see it.</b></p>
 <p>Then I talked with someone I really trust, a man who is open and honest with me. He told me that every time I talk about this work, I get excited. He was right. I love the process, and I love helping people. He helped me see that I really do have the experience.</p>
 <p>It took somebody else to show me. So if there's something in your business you're not seeing, I get it. You're standing too close, and so was I. I'd love to help you find it.</p>
 <blockquote>"I built this process because I kept watching good businesses fail not because the owner didn't work hard, but because nobody ever sat down with them and asked the right questions."</blockquote><p class="by"><b>Mike Hill</b>, founder of Loam Strategy</p></div></div></section>
-<section class="book" id="book"><div class="w"><img src="assets/home-by-six.jpg" width="720" height="1080" loading="lazy" alt="Front cover of Home by Six by Mike Hill"><div><h2>I wrote a book about this.</h2>
+<section class="book" id="book"><div class="w"><h2>I wrote two books about this.</h2><div class="books">
+<div class="bk"><img src="assets/home-by-six.jpg" width="720" height="1080" loading="lazy" alt="Front cover of Home by Six by Mike Hill"><div>
 <p class="t"><b>Home by Six</b><br>A Small Business Fable About Staying Human While AI Does the Busywork</p>
 <p>Every night at ten, Walt Brennan is still at the kitchen table. He runs his dad's heating company and he's good at the work, but the emails never stop.</p>
-<p>It's a warm, funny story about a business owner who gets his evenings back. It's also a hands-on field guide, with worksheets and AI prompts you can use the same day.</p>
-<p class="soon" id="book-soon">Coming soon to Amazon</p></div></div></section>
+<p>It's a warm, funny story about a business owner who gets his evenings back.</p>
+<p class="soon" data-book="BOOK_LINK">Coming soon to Amazon</p></div></div>
+<div class="bk"><img src="assets/open-house.jpg" width="720" height="1080" loading="lazy" alt="Front cover of Open House by Mike Hill"><div>
+<p class="t"><b>Open House</b><br>A Real Estate Fable About Staying Human While AI Does the Busywork</p>
+<p>Becca Tolman eats dinner at red lights. She's a very good agent. Then she drives past a house she sold nine years ago and sees somebody else's sign in the yard.</p>
+<p>It's for anybody who sells homes and has lost touch with the people living in them.</p>
+<p class="soon" data-book="OPEN_HOUSE_LINK">Coming soon to Amazon</p></div></div></div>
+<div class="promise"><div><h3>Reading one of them? Bring your answers here.</h3><p>Each book is also a hands-on field guide, with worksheets and AI prompts you can use the same day. My Business Promise is the free digital workbook that goes with them.</p></div><a class="btn" href="https://promise.loamstrategy.com" target="_blank" rel="noopener">Open the free workbook</a></div></div></section>
 <section class="faq" id="questions"><div class="w"><h2>What people usually ask.</h2><div class="qa">
 <div><h3>Is the quiz really free?</h3><p>Yes. Twelve questions, about three minutes, and a real result. No email required, no catch. If you want me to look at your answers personally, you can leave your email at the end. Your call.</p></div>
 <div><h3>What's the difference between the quiz and the full assessment?</h3><p>The quiz identifies your primary blind spot and gives you one action to take. The assessment goes deep: a conversation across several areas, real research on your business, a full report within two business days, and a 60-minute session with me to build your actual plan.</p></div>
@@ -114,7 +124,7 @@ body{font-size-adjust:.47}
 <div><h3>How do I know this is worth my time?</h3><p>Start with the free quiz. Three minutes. If the result doesn't feel like it's describing your actual situation, nothing lost. If it does, you'll want to go further.</p></div>
 </div></div></section>
 <section class="end"><div class="w"><div><h2>The hardest part is admitting something needs to change.</h2><p>You've already done that. The quiz takes three minutes.</p></div><a class="btn" href="#quiz">Take the Free Quiz</a></div></section></main>
-<footer><div class="w"><span>Loam Strategy © 2026</span><span class="fl"><a href="quiz.html">Blind Spot Quiz</a><a href="assessment.html">Assessment</a><a href="refunds.html">Refunds</a><a href="mailto:loamstrategy@gmail.com">Contact</a></span></div></footer>
+<footer><div class="w"><span>Loam Strategy © 2026</span><span class="fl"><a href="quiz.html">Blind Spot Quiz</a><a href="assessment.html">Assessment</a><a href="https://homerun.loamstrategy.com">HomeRun App</a><a href="https://promise.loamstrategy.com">My Business Promise</a><a href="refunds.html">Refunds</a><a href="mailto:loamstrategy@gmail.com">Contact</a></span></div></footer>
 <script src="config.js"></script>
 <script>
 // Launch offer bar. Turned on, off and worded by PROMO in config.js.
@@ -126,13 +136,13 @@ body{font-size-adjust:.47}
   if(p.ctaText){var a=document.createElement('a');a.href='assessment.html';a.textContent=p.ctaText;bar.appendChild(a);}
   document.body.insertBefore(bar,document.body.firstChild);
 })();
-// Book button. Shows once BOOK_LINK is set in config.js.
-(function(){
-  var u=((window.LOAM_CONFIG||{}).BOOK_LINK||'').trim(),s=document.getElementById('book-soon');
+// Book buttons. Each one shows once its link is set in config.js.
+document.querySelectorAll('[data-book]').forEach(function(s){
+  var u=((window.LOAM_CONFIG||{})[s.getAttribute('data-book')]||'').trim();
   if(!/^https:\/\//.test(u))return;
   var a=document.createElement('a');a.className='btn';a.href=u;a.target='_blank';a.rel='noopener';a.textContent='Get the book on Amazon';
   s.replaceWith(a);
-})();
+});
 // Phone menu. Without scripts the links simply stay visible.
 (function(){
   var b=document.querySelector('.menu'),h=document.querySelector('header');

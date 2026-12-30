@@ -33,6 +33,9 @@ window.LOAM_CONFIG = {
   // Example: 'https://www.amazon.com/dp/XXXXXXXXXX'
   BOOK_LINK: '',
 
+  // Amazon page for the second book, Open House. Works the same way.
+  OPEN_HOUSE_LINK: '',
+
   // Where admin notifications go.
   MIKE_EMAIL: 'loamstrategy@gmail.com',
 
