@@ -36,6 +36,11 @@ window.LOAM_CONFIG = {
   // Amazon page for the second book, Open House. Works the same way.
   OPEN_HOUSE_LINK: '',
 
+  // Stripe Payment Link for the $97 HomeRun App. While this is blank,
+  // homerun.html says "Opening soon." Don't fill it in until the app
+  // itself checks for payment, or buyers pay for something that's open to all.
+  HOMERUN_LINK: '',
+
   // Where admin notifications go.
   MIKE_EMAIL: 'loamstrategy@gmail.com',
 

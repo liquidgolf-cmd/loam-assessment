@@ -1255,6 +1255,7 @@ Return ONLY valid JSON, no markdown, no preamble:
 }
 
 function bookingCta() {
+  const REFUND_LINK = ' <a href="refunds.html" target="_blank" style="color:inherit;text-decoration:underline">Refund policy</a>';
   if (IS_TEST) {
     return {
       buttons: '<div style="background:rgba(231,76,60,.15);border:1px solid rgba(231,76,60,.3);border-radius:8px;padding:16px 24px;text-align:center;"><div style="font-size:12px;font-weight:600;color:#e74c3c;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px;">TEST MODE</div><div style="font-size:13px;color:rgba(255,255,255,.5);">In production this is your Stripe payment link</div></div>',
@@ -1272,22 +1273,22 @@ function bookingCta() {
   if (STRIPE_LINK && !promo) {
     return {
       buttons: `<a class="btn btn-stripe" href="${STRIPE_LINK}" target="_blank">Book &amp; Pay for Your Session · $500 →</a>`,
-      note: CALENDLY_LINK
+      note: (CALENDLY_LINK
         ? "After payment you'll land on the booking calendar. Pick a time at least two business days out, so your report is in your inbox before we meet."
-        : "After payment you'll receive a booking link by email."
+        : "After payment you'll receive a booking link by email.") + REFUND_LINK
     };
   }
   if (CALENDLY_LINK) {
     return {
       buttons: `<a class="btn btn-stripe" href="${CALENDLY_LINK}" target="_blank">Book Your Session →</a>`,
-      note: "Pick a time at least two business days out, so your report is in your inbox before we meet. Payment is collected before your session."
+      note: "Pick a time at least two business days out, so your report is in your inbox before we meet. Payment is collected before your session." + REFUND_LINK
     };
   }
   const subj = encodeURIComponent(`Assessment complete · ${clientName || 'New client'}`);
   const body = encodeURIComponent(`Hi,\n\nI just finished my assessment for ${biz.name || 'my business'} and I'm ready to book my session.\n\nA few times that work for me:\n\n`);
   return {
     buttons: `<a class="btn btn-stripe" href="mailto:${MIKE_EMAIL}?subject=${subj}&body=${body}">Email Me to Book Your Session →</a>`,
-    note: 'I already have your answers. Just tell me a few times that work.'
+    note: 'I already have your answers. Just tell me a few times that work.' + REFUND_LINK
   };
 }
 
