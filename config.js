@@ -37,7 +37,7 @@ window.LOAM_CONFIG = {
   OPEN_HOUSE_LINK: '',
 
   // Stripe Payment Link for the $97 HomeRun App. While this is blank,
-  // homerun.html says "Opening soon." Don't fill it in until the app
+  // homerun.html says the app is free for a limited time. Don't fill it in until the app
   // itself checks for payment, or buyers pay for something that's open to all.
   HOMERUN_LINK: '',
 
